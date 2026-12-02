@@ -1,6 +1,574 @@
 {
- "updatedAt": "2026-12-01T17:27:56.589Z",
+ "updatedAt": "2026-12-02T22:47:58.384Z",
  "items": [
+  {
+   "title": "US Supreme Court weighs state bans on assault-style rifles",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85aFhaeUh5YUJTUXR1eDNzR2xUenRXUjVCMHVCTW9GeWo3OHlIWGg1UkRCOHN5NEE1ZkhqeW9DN3Y0Q2hfekZ5aFA1ci1HVnEtNjBySjQtZEFYd3M?oc=5",
+   "source": "BBC",
+   "pubDate": "2026-12-02T22:20:42.000Z",
+   "tags": [
+    "court",
+    "supreme court",
+    "assault"
+   ]
+  },
+  {
+   "title": "Indrani Mukerjea gets in-camera hearing in CBI court over personal questions",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOGhkSFhwUEtjV0N4Rm5ocDhIclpfSGtxb3RJN3ZGaHNPa3p2aTlNMkFMV1ZXM0NwcXV1c05IbXZVYjJ4bXVnOFBQNmRvX3d3VjRXQ2QxOWFVLVdtMnBaZzV2Ylp6WVVZbGVDbGtCbklwYkx0NGtkaTZKelQ0bi0yOVNUZzhmYXNTRE1YUk83eGRjRU5oZFZGLVAtWktVcG1GRmQtTUx2MXBwQ3NHTld1TG84Sk1uZlRWSnozT2JLd2N1ekRJX3FUUEQ3UDd6bFotSk5vSnVEaErSAd4BQVVfeXFMTTRUanJHVlBRc2ZaNGcxUUEzYjBpUU5zNDlNcmJ2c3d0UGNsOGs4ZnlKS1RVdVRxMXdKOTlKeUcxbFVfU1FFWE05ajFwYjctQ05ONGVpTDZTWWoxbXBxTEIwb3JhREhFVk1qXzJGZUFzbE83ZHVXa1FZd05FR05rR0lXUzJiZ0Y3T0JoNEtiRFprT0JHamU3blI5S2dxT3pyZ1A1S282VWd1OUdUNXpfTXl0UDVVV3pmeVZYc3h2aDQ4NDV3QjlEenlBVHdnQlJ0Q25BTWtzLVdsMXNUTnFn?oc=5",
+   "source": "India Today",
+   "pubDate": "2026-12-02T22:13:53.000Z",
+   "tags": [
+    "court",
+    "cbi"
+   ]
+  },
+  {
+   "title": "14 years on, SC OKs UK murder case extradition plea",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbFlMY3pHMUZoNG1iTTB2ZjhRNG9LWko2OV9ZRi1ySzRGaXFJNS1CUTFpWkJJY0hRZDdobnpyME1FZGVVYXFHcjBzUS00N2hhMTBNOXdPUkhWbmxWNjJlc3VmX2cxOVgyU3RoTUd5YVd4MGkwb0oyNHp5OXlCWnRIclBUYXF2SDE1OWZSOUQzZ1BlYVh2VzVydFJJa0pnSTYxWGtmQ0JVOV9Hc3J5YXBFR0IxQXFLYkR5alHSAb8BQVVfeXFMT0pSNkFWUF9QS0hVbjFnMWV4NlpGRlRZbnRNZ3RhNHZJRUU5ZUtMQWlyaVdOa2dReXFHbWFIdnU3WEd3RnAxQUNHVTYtQkhmeXVMOHNBUXBYODE0cGgzdkR3WkJqNVpJMjduZ0FvVVlCVjkxaFZwVnF6YWRNQnFDNEVWQ2dJSVdkd3c5QkVOV1FKTWlfSXdKX2JxVDVLTngtdFY1c1F1UUtpNktwY3FlR2hjblFMZng3OG5ZVnpNSmc?oc=5",
+   "source": "The Times of India",
+   "pubDate": "2026-12-02T22:00:00.000Z",
+   "tags": [
+    "case",
+    "murder"
+   ]
+  },
+  {
+   "title": "ED pegs Unique Exports money laundering proceeds at Rs 223 crore; attaches 21 properties",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWE9nbk1DUzFES0pyeVdURlMtMmpDZnNVckJXckhHTTNKckE2S251ZFBpU2cySzZkaENkM2dOV3ZYMVowSGFQbGhZeW1ONFNndlpzTmw3YWF6YVlFNllEbkVtRTBmRkNPcHZjTG5pS1JxVmF3TVZ3MGhWa0c4QVg3emVvaHlOcTkzV3p1bWdnVVVldEJaTXA1Y3FXSlI0R3h5M0E0SkhwNkNDMk13ajNzNHJqSTNDNEp0MmozUlNZZlhBcDJwWjd1a2VpaDJZZlppa3l6X3JERDB5and1b1pOdHR6eDhoZWhXNlRsX0huSXQyblo50gH6AUFVX3lxTE95X0ZKdlpFajlQbm9fX3hMemR5MTRzMTRFZzVIRlpJUHQyZGEwYzc1Y2xjbEFlTUk2SURkTG9zX3F5Mng0Yllja2VpU3dJaTVPMmhKZkFUeDM1NkJrWXJXNnc4SlI0NnhCbUtIR1pULXRvcGMtQVRqYy1SeW9NRjFKdXlyMmNWTUFXMTBLUm9LNGItOVZnb0pVclRfWk0xY1hUbFRockU4ZjFEMzUtTDBFVUtYSzhJLWU3ck5LejlwVnpVWnBBcC1BaTJRZzhPWndjWFA0WVdLSEh6N24zQVctNlNVcnVMaUxVVlhyWHBnb2NlY1RJRFVBVGc?oc=5",
+   "source": "The Times of India",
+   "pubDate": "2026-12-02T21:41:00.000Z",
+   "tags": [
+    "ed",
+    "money laundering"
+   ]
+  },
+  {
+   "title": "Surat builder’s son accused of ‘abducting businessman’ to contact daughter gets bail",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWctZEt4MWJPcVdCaHp5UVpPdDRzaV9zaTFTUHJyUlZpelhlRkJxVmUzOE5vYkFLci1EOERXTlNpTkk2TEpvZXVVTEI4aUEyYkx3Um40VEtUTkxzNGVwUjhacHhKb3NFbmU5b2R3QWlQRjN2RlV0STAybDlXQlVQTTR5WktnVUwyWDNtWVRuN0hXZzNiSnQxTGYzSktGazjSAaYBQVVfeXFMTVpGSHA1T0E2X3ZnNG5kVUJXU25nbW9pekJwRVhKelViLTRWTmR5dlRHcUZBVS1ERVU1MUhzcUd4aE52X1Z1dUdHcVp5akxOdDlmSllxNnBSMldQV2dqOFBRRXp6cjNraWJ2V1ZsTHdfNGRWYWhaWXNycEpfUEJZaFd4VTgzSXhVR1ViY3lNeUNOOEthUDNjajVhZnNCNWZSb2h5UlU4Zw?oc=5",
+   "source": "The Indian Express",
+   "pubDate": "2026-12-02T21:30:47.000Z",
+   "tags": [
+    "bail",
+    "accused"
+   ]
+  },
+  {
+   "title": "Will ED slow down probe against DMK’s ex-mins: Annamalai",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNlA4OVRhSnBYZXY2cEkyUU1pWXhfcTQwSlNuWmpiOHVzQm16MUIzUzZJSEJsMHA0Qkt3dTBzTUhyX1ctRnFjOWpQSmpZZzVsS3dlcHB1UnlGNTZxUmdQcjhaZ1VvME1PWU1QWWN5aXBveTUyQm5fM1JxVnp0bzVLSXJyeGEtODRMang1bTdwNDBrb0toVlM4WnkwbUNUWUtRN2xpOUdVV3ludl81d21HdzlJOGt0bHl5azFONFlhbUxDS2o5VHE0UdIBzgFBVV95cUxQYng0aE1QT0l0TXJjdkVOZnlRdExYZkNraEE1VkpEMkp0ODZwZU9hbE1ReElCN1pxd1pPWFVSRkpfcmc4RlFBcDJIRmJxUloycmhDRDBhSjlQZXRyeFdfc2pCNXd6bDM3TzZrVlNqcTB3YTlHYWQ5WTJ6VldZeFluSjFjNXAyLXRVOTJjUzYwR1ZXOUFiSm9zenJYX0ctTExERE9RV09iTjh5cTdEUE5SMDJqZUNSbGJreHphLTRMZ3l5OG9CZUpKaWNWVWRWQQ?oc=5",
+   "source": "The Times of India",
+   "pubDate": "2026-12-02T21:24:00.000Z",
+   "tags": [
+    "ed",
+    "probe"
+   ]
+  },
+  {
+   "title": "Madras HC Admits Plea To Make Tamil As High Court Language",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUm52c3RSNWxid2gyWV93NlpYSmdDWGNqd0lTWTdHMF9pVHZnYVlBVk1WblRkY2Z0TFUySkNPVkJkZFZXelB2YmRUd2thVzlyR2hYNmdrcnZuYU1iU05CYkZDQkIyTEFVc1dhbTVVZXJ5eTlqTGNqcDVEVDE5dXk3Ujc0WEtoWldPbmw0Vkhyc0xCME5GejNzd0x3c19mNmlQeVFrZE50bWNrNHhnMXVFVFhSRG1kSEp6TFloSXRmMUxKd1HSAcgBQVVfeXFMTl9CNk94WG1KRFZhcnY1X0hKakJNVG1TOWZHR1NtNkF6UnAwdklHa0tUUHVkblZxTDZ3MmlZMkVVSVlaZDhoZzFRQm5xS3FsMGNwUE1OV2ZEZW9BNnkxVndPOTF0Mm51LVI0bFc4Uk5yY2pTVmVFRFdLWEFVZXVNc21Lbk03OE1yLUstSFdRMHJBWTA0SXI4S0dhXy1Iek9nUXlRQnA1eFljcmMycjJvQTNIZjFSd1E3cjhzMnJSSXo0QXBoTks2Vmg?oc=5",
+   "source": "Deccan Chronicle",
+   "pubDate": "2026-12-02T20:13:57.000Z",
+   "tags": [
+    "court",
+    "high court"
+   ]
+  },
+  {
+   "title": "US Supreme Court conservatives skeptical of bans on assault rifles",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5",
+   "source": "Reuters",
+   "pubDate": "2026-12-02T20:02:37.000Z",
+   "tags": [
+    "court",
+    "supreme court",
+    "assault"
+   ]
+  },
+  {
+   "title": "CBI registers case against man allegedly posing as PMO functionary",
+   "link": "https://www.thehindu.com/news/national/cbi-registers-case-against-man-allegedly-posing-as-pmo-functionary/article71770335.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T19:51:44.000Z",
+   "tags": [
+    "case",
+    "cbi"
+   ]
+  },
+  {
+   "title": "3 Indian nationals arrested after grievous stabbing incident in London",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOExsRXFNZzd4SjExVDZCSEJ1THFoVFpka1BCQ19FeHdPajM3dUZEb1JXSlRZdnljMDRQS2JsclFWcGQ1LWhsSmhIZE1VYWNzMFJVTFRoZkZXUFlHdGVHMTlaQXhBd3FJQW9VZWR4elZzekdWMWRSa2lHcHZiLVRyWXBDTkhOTkRPX2dIWWVSMzJfTlJxdHlqajhacDdsTFhwNzFzWW1MOTNVY0g3ZDhFNk9Calh6ZzVEZllZZFgxVWMtMlhFZEZBTllRbXhzb21FU1JPNFVheUNwZi1iRWFUUHdSSDVqVHF1Z2hV?oc=5",
+   "source": "India Today",
+   "pubDate": "2026-12-02T19:49:08.000Z",
+   "tags": [
+    "arrest"
+   ]
+  },
+  {
+   "title": "Forest guard dies of cardiac arrest in Vellore",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/forest-guard-dies-of-cardiac-arrest-in-vellore/article71769425.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T19:37:14.000Z",
+   "tags": [
+    "arrest"
+   ]
+  },
+  {
+   "title": "US appeals court declines to rehear Thomson Reuters AI training case",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUlfUDg4VkQ1MjlyTkNyck40OGFmcHJ6LVZGcDFMak9iQzBlcEhoNTlEX1I2ekxMTkxqVktmNndqZ2dZOGNrcW9nU01lQkJya0hoYW1EYzNWSE5COFhGWThreEhQT2c1dHlYSFdIUWdzV0tRQlhyamV6YVRwUG53X0VWa2ZkQ2IyX1RnR2NsUlpvMEtiOUdlZno2a3lBenJTTEE1Yl9kdnJ6Q1ZGQXlxdzVLTlFmLWVEMkE?oc=5",
+   "source": "Reuters",
+   "pubDate": "2026-12-02T19:25:39.000Z",
+   "tags": [
+    "case",
+    "court"
+   ]
+  },
+  {
+   "title": "Girl allegedly killed by stepfather, court told",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GcEdBcFlwYkQ1Mk9jaktVVU1fQkhuX0g5R2dxYjVUeEFkZ0hWcW84Snd5MUZ2c0E0OFpyVmNMWXh2Y2ludE5lVVI4M3FrRnNMUVByazY5RVR1cVk?oc=5",
+   "source": "BBC",
+   "pubDate": "2026-12-02T19:12:41.000Z",
+   "tags": [
+    "court"
+   ]
+  },
+  {
+   "title": "Prior approval not necessary to investigate accused officials in Sabarimala gold theft case, says Kerala HC",
+   "link": "https://www.thehindu.com/news/national/kerala/prior-approval-not-necessary-to-investigate-accused-officials-in-sabarimala-gold-theft-case-says-kerala-hc/article71769824.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T18:50:53.000Z",
+   "tags": [
+    "case",
+    "accused",
+    "investigat"
+   ]
+  },
+  {
+   "title": "ED searches NGO premises in Hyderabad, Warangal over alleged Maoist funding links of Gade Innaiah",
+   "link": "https://www.thehindu.com/news/national/telangana/ed-searches-ngo-premises-in-hyderabad-warangal-over-alleged-maoist-funding-links-of-gade-innaiah/article71769720.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T18:44:53.000Z",
+   "tags": [
+    "ed"
+   ]
+  },
+  {
+   "title": "Police bust call centre racket targeting US loan applicants, 29 held",
+   "link": "https://www.thehindu.com/news/national/telangana/police-bust-call-centre-targeting-us-loan-applicants-29-held/article71769857.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T18:40:55.000Z",
+   "tags": [
+    "police"
+   ]
+  },
+  {
+   "title": "DMK supported delimitation Bill to evade ED cases, alleges Tamil Nadu Law Minister",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-supported-delimitation-bill-to-evade-ed-cases-alleges-tamil-nadu-law-minister/article71768166.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T18:39:35.000Z",
+   "tags": [
+    "case",
+    "ed"
+   ]
+  },
+  {
+   "title": "PJTAU suspends professor following harassment complaints by students",
+   "link": "https://www.thehindu.com/news/national/telangana/pjtau-suspends-professor-following-harassment-complaints-by-students/article71770380.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T18:34:59.000Z",
+   "tags": [
+    "complaint"
+   ]
+  },
+  {
+   "title": "Uttarakhand: Man arrested in connection with army soldier’s murder in Rudraprayag",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk5SSGc2bzVNVjMtUWRSVkRqWTJyd1B6aHl6UHNRTlNFMHlXcXdxU093SzdLT0NmYVVGSTZTdzhXdzBBbEV5U01iUE8tMnU3OFVwQl80TnQxaUVvRWpPWi1WZEJvVEdSMUZkMmc2a0RNQ2FEdEFNYkxxQnM3UkR6N3FHMTdXZmtubWlhWFp5aTZCV2dtVy1ia2dHN0ljaVUyeHhlTnVEeFJ0WWp0Y0FxSzFyVFbSAboBQVVfeXFMTkY0QkxRbndTSmwyUS1YUDVyZXIydVZOdDdrcHVFd2FiMmw4cWRRREdYbk5NR3lDNU1nQWtGQ1RrMGFxU3ZVcEYxZk9peURFeVk5ZmF5Q0h5NzBWcG1GSzBoTHhCMUNMQnp2eFpISkhDRlpmeFpVT000dzFQV1V5NEZ2US15a3A0LWVDVmVlTkloaFBnUWVfWGtJaUx2WFdNWkNINHpUVXQxZFF6ZnVORlFTN2lPQXU1QWZn?oc=5",
+   "source": "ThePrint",
+   "pubDate": "2026-12-02T17:49:46.000Z",
+   "tags": [
+    "arrest",
+    "murder"
+   ]
+  },
+  {
+   "title": "Water supply disruption in city: panel to probe lapses",
+   "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/water-supply-disruption-in-city-panel-to-probe-lapses/article71769455.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T17:48:40.000Z",
+   "tags": [
+    "probe"
+   ]
+  },
+  {
+   "title": "Coagh: Daughter of IRA man killed by SAS fails in supreme court bid",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YQW1sbGRJanJWbEkzQkZZbGRMSlVCdVRBYkpKZ3hxcW1GTnZrRWRLNXRBbWJJS3ZYMlo1RHY3bUNKU0hFb09PYmRiMTBkY08tcWk2SHRPcXp0VUk?oc=5",
+   "source": "BBC",
+   "pubDate": "2026-12-02T17:32:43.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "2020 riots: Delhi HC seeks police response on Tahir Hussain's interim bail plea",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDZYd3B5LXdNY29seThWa3lUZVl3VnVuUXIwSmRZNDZMODlMazg1YjVjaE5BR1hmQ09BeThnOS1JZG5aMFplTVlEMy1VMnFNMTIzSExfOFBFRWU3WGlISzhmaFJvbV9TOWcyUUtyWVZXdU53SUZWa0o2V2ZCbFoyUmpsS1E4RzdYU2E1VG8wMUtoRV9fVEViUTJENXNDbTFFRWJNa1d4UjM0aE5pcUY3TEpqWHJpS2JMVmZJOTE5d0xtc3RMU0lZ0gHUAUFVX3lxTFAyMWFCUmRfMFRmanUwMWgyMjVFdWdxQ0dMVEFsakZtXzEtM1JMeDFrX1Z4a1JyV0t1TzNURjVjOU5vVGNsZXU0X2hXQWl1RjBBXzdCd1U3MElTQUlnaHczWjhCa0JyMWprNmVKdE44VUdMaEZHX205QVdhNXZneW1jdUF6ZWItRjdoTElzNkh0eHhHcmxnS1l0Y1c1bDFKYzJZVXE3YjBIOC1QZjh5RWptTzFBMmttNUp6UEpoR3owWF8zQzdmQ2o2dHo3WGtsOWw3dzhY?oc=5",
+   "source": "The New Indian Express",
+   "pubDate": "2026-12-02T17:29:54.000Z",
+   "tags": [
+    "bail",
+    "police"
+   ]
+  },
+  {
+   "title": "HC seeks physical appearance of three IAS officers in contempt case",
+   "link": "https://www.thehindu.com/news/national/telangana/hc-seeks-physical-appearance-of-three-ias-officers-in-contempt-case/article71770501.ece",
+   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
+   "pubDate": "2026-12-02T17:28:41.000Z",
+   "tags": [
+    "case"
+   ]
+  },
+  {
+   "title": "Uttarakhand High Court denies protection to ‘live-in couple’ under UCC for failing to register relationship",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMUEtWlFOY0tZUjB0TWRmWlQyR1FRbm13WENNZTBKSmxHWlFCNEZ4a21FUGFiMzVtVDQycm9hLVZXNERDOTcwSEwxdTE0a1Fxc0Z3NFNEOTRmWWV0Ni03dmxvdGREMEItQTlyY2ExejAzWkNjdEUyb3VMeHRtcWR0YWhEMzRGTzF3UzRCZlhDZHZsdXBJUnhMajRPX2Q3aTlrVWdGeUlabkFMWUZMNHB0TEhtNGM2U2NfcndwaGR1RTZ2eGd4ZUUzdWJoSGtaa3phVDlCNU5ZS0dXNTdMZ3BYSGZndmRJWGhGWF9uenZ2VjBiRVYxeHVONTNMR1g5VDFqSHRHYTlrc9IBjgJBVV95cUxOaUtPaFBTaU1TY0VVRjJKN2FNaEFwajl6bUQ1ei1TUW1iRWpicGo2Q203YmVyTlJwSFdnSHhnblBMZVJlQXBxbjZ4QUFfTDhHaWpMUTQ1T08xemZZZFE4aUo1S3haYy1Dd3ktTW9IcmN3aVNCYU00WloyazJfSGg4Umg3VldsR1NFSXdUcFNhNFhQSlF0U3RmWUhfUTQ2akxKdmIyYWFNLTNPM3BjOEJQZ2ZycUY4WmZfSTVTZ0xoX01pUXJyMkc1MkstMTJhVFdkU282MEJfQnNMTlAwdVhMSHZmZE5jR1NXREIzUHNBU0taR21UVElZYXMwQ2hPbWpkRTF6eGFxMzNIekozNEE?oc=5",
+   "source": "The Hindu",
+   "pubDate": "2026-12-02T16:37:52.000Z",
+   "tags": [
+    "court",
+    "high court"
+   ]
+  },
+  {
+   "title": "CJI Surya Kant, Supreme Court Judges Perform Groundbreaking Ceremony For New Lawyers' Chambers, Arbitration And Mediation Centreas",
+   "link": "https://www.livelaw.in/top-stories/cji-surya-kant-supreme-court-judges-perform-groundbreaking-ceremony-for-new-lawyers-chambers-arbitration-and-mediation-centreas-561013",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T15:37:47.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "CJI Surya Kant, Supreme Court Judges Perform Groundbreaking Ceremony For New Lawyers' Chambers,...",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNR2lvTzVoZW5vZnlwUzNldzh4UmxJYnpvR21RdHVkeUI4aVFSMWtsT19hLXQyLWFMWVRBSFJMZ0VjT0tTNUh6dDRLMU02c1NWbTJPeDdLNU9xdGstaWUxYUFxWWF5VFZmY0hsMWRZemE3QUhNOVdPdExuTGY0LWR1LUotZWNtYlpyb215QWZMXy1GMmFaOVF1OWNZd1JmcGhHeXgweTVhNU1xRHdKQmlQd2pjZHYxZ1FJdW85MnlZXzlOT1ZmdTRDTkE5QVJVRmY4dklxRmRtSzhsVURFNnA5eUNGR0VYMlhwS2dqc1VYVEpBR1NET0NtSVhxQ0Iwd9IBgwJBVV95cUxOaWh5WTZGSHlzOXBvVGlmV0ltZkYyUTJvN2F4azVYTzk2ck9EZjNXNFViaGdROEwxM251VV9SQzY3TFYwNVNfYzc3bE9GUUhzV1FUcURDblZwYmpMTzR1TmQxVjRQRmwyOVBhZWJnYktmUkRSSFhtREY2VjhFeWtfSVE3MmdzdjFRODhmckUzbzVHTVpxaE1vZnU3U0Rtb24ta0t3NlNaZi0wd0VHTjlmRkhKUHhKNzV3bWpTVk9rRlNwMW1SQkRqZVlvTTB6WkRTNk9IVmFBOHFqblJjekxPOEJIMDc2MDh6MDFienVHLWd0WjhOaVBOTzl3UjBvbVA3UGd3?oc=5",
+   "source": "Live Law",
+   "pubDate": "2026-12-02T15:37:47.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Cases Registered Against Persons Making Abusive Post Against Justice Victoria Gowri: State Tells Madras...",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeEFoVDlYaHZqZGJjWjRrdFJXeWoyeDc3X0dLcHo5Wk0zaGItY0QxZW1qYlkwYnFsRXdlT2REOVRpQmg0Ulk4bzZSS3RyV0t5X1NOdTVKbE5lU2xVTmdNU25oQWNPVUU5Q0tJc2Nob1lITnZRNE9GWGgtYldwS082UGItb2sydjhKQ3BpaGtXSnRncGt6MWNNWENVYzVRWDVuZ0Y0QWR3dTNuUVRCZE0zSlk4ZVlDTXBFWDUtVDVwUWduRDlaeEpYV3I1TW1iZXlGWWZ6M9IB2gFBVV95cUxQRThWLUxWcEM2enRRZzN3SmFMdW5GeTI5NnhvcHdoenN2VmNIa3RGRkJ2dmNPZm00OWRFcE55NDc1cWZRdkduYlNfOXJVV3dlcjQyQWx5dUZHZ3Z3WFNIRTFOOW9LcVNYMDRGNVF6MWd0ODNXNEE1RXE2ZGR1SmFjc0x0Nl9hMElOT0xQUHJVeW9lR1ZLbWNmMGRBNUVxSUlhcGxMTHhJX3Q4SUY3QzlRX3ljME82MExHMk9jSHhIYWYtOVI3QTdVS1YyTFBLLXVRbnFLc2Y2ZFpaZw?oc=5",
+   "source": "Live Law",
+   "pubDate": "2026-12-02T14:58:14.000Z",
+   "tags": [
+    "case"
+   ]
+  },
+  {
+   "title": "Supreme Court allows man with 9 criminal cases to go abroad, says wife will be jailed if he does not return",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVlZDWC1UYkRZZUJXWjJCZE5kS0RuUDZXSWFyeVBNR2R4NmNpSGVnQjd6ODRtNG5TTHJnTHdKLVNvaHlyWldSbTFfMjJ4R1UtaWxkTkxaendmcXJCTW9ObFpac1FNbmVDV3REclpDLXZPanVxUGUtRjRiRXpaalNJN3RTZE9FOFhQdkVORVk4V2x6STJOREZBTzBQOFh2RTYyc1o3aHVvWGVUR0YtN3BqemlEcWxBUHVZTWFtdWlENmhwaC13ZFVFTDZRZWV3VEsxOHktcDhlaGtIOTNFWVVpUzA4QkXSAfIBQVVfeXFMTzNZck8taFdacDV3dXJmZG04ZVdKX19kNUFtbVJvVEp5bWE3Q1RuV1hIRm83TzgyUldHNENWYjFPaE1hQ3VSQjZyXzQ5cVZxVm9aVFRRWGVfTjFKS19RQWhjWFdlTEtqbm1fTm8wYTQzRVM1ZExOOGJKWXpTei0zMkZNQ0NUWHlZdW9fTmtEQ2I1TkhueWg3cUxuQ0hkbUJCUDVlNk56NjdibElmNGp4UFBrSWlYRGgzNkZEWm9JenRadnZBOW9VUkxlNWdQX0xlVFdUamh5SEplYTFnY1E2SktXZ096S2VHTTFTQjBaSzMzRHc?oc=5",
+   "source": "Bar and Bench",
+   "pubDate": "2026-12-02T14:54:25.000Z",
+   "tags": [
+    "case",
+    "court",
+    "jail",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Open second bank account in case of cyber shutdown, Britons told",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04TWVIUENyMHRVM1l3WlVxSDZfS09pcTY0V21FY3JsVzdnZjc5ZlBtbjBKdl9aOVBETXFlQXNzSVF4bmdPOTExR3hCLVBTcXdzZHoyazJ1eDFxZjA?oc=5",
+   "source": "BBC",
+   "pubDate": "2026-12-02T14:48:03.000Z",
+   "tags": [
+    "case"
+   ]
+  },
+  {
+   "title": "Homeopath Must Suspend Medical Registration To Enrol As Advocate : Supreme Court",
+   "link": "https://www.livelaw.in/top-stories/homeopath-must-suspend-medical-registration-to-enrol-as-advocate-supreme-court-560992",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T13:40:29.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "FIR Can't Be Quashed Merely Because Investigation Was Carried Out By Unauthorised Police Officer : Supreme Court",
+   "link": "https://www.livelaw.in/supreme-court/fir-cant-be-quashed-merely-because-investigation-was-carried-out-by-unauthorised-police-officer-supreme-court-560993",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T13:00:03.000Z",
+   "tags": [
+    "fir",
+    "court",
+    "police",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "FIR Can't Be Quashed Merely Because Investigation Was Carried Out By Unauthorised Police Officer :...",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVW41V1pkN2RiT1h4UUhiSDluYktScFRPaGFPaEFYWFdXaFREUW1BcldsbjluT3FRNkJwYVAwbkhNNVpGQ3JsNEI2YmpaenN0ZGJzYzFFX2ZTYm9oY3hNcDdBV0FjN1JLSFdIUWtGLWE0RjlRU0YyQjZZUDZVU19YdTlBNWN1UkR4SHBqdlZ4Wnp4ZG52aENrc00xakdiTnNpM2FiOTVqZzZ3UVNmc1R5cUYtUFZpVjhoNHNxUXFIeTltbEV4TTVWX1JfWm1PMHRuVW02RjhfQVlDQ25vTjlLd29pdEFHYWVv0gHuAUFVX3lxTE16VVQzSHF1U2o3UUdhblB6NEVTNzdEMVMycG5qM0dfandEamtvSmItWm1LMGZlX2ktNlAzUExjbDVSdWpReUxnU3RwOWlXWThLQm84WHFzVXV1LXdZbVZjUDhlVGdIbzNKcTM5dHp5MERMazI4OTBzMWVSZ1dNanZXR2hIRFhORFJ5SVNlNGl6T2RkOU5jVDByaEdkNUNXSkw2dmxHTElrZlhva1hIY1QtRVhkbTNNV2xtX3FGUmlmT1RpNm5WRVNHZFRBc0xmTDRQdmFaRGZ0NTdyTFQ0R2dXS3RwNWpOMHZ1bVBHckE?oc=5",
+   "source": "Live Law",
+   "pubDate": "2026-12-02T13:00:03.000Z",
+   "tags": [
+    "fir",
+    "police",
+    "investigat"
+   ]
+  },
+  {
+   "title": "'Make Delhi Safest In The Country': Supreme Court To Police In Suo Motu Case On Crimes Against Women In NCR",
+   "link": "https://www.livelaw.in/top-stories/make-delhi-safest-in-the-country-supreme-court-to-police-in-suo-motu-case-on-crimes-against-women-in-ncr-560990",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T12:48:27.000Z",
+   "tags": [
+    "case",
+    "court",
+    "police",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Gen Z Protest Violence | Only 2 Protestors Have Made Complaints So Far: Enquiry Committee Tells Supreme Court",
+   "link": "https://www.livelaw.in/top-stories/supreme-court-gen-z-student-protests-enquiry-committee-says-only-2-protestors-have-made-complaints-arrangements-being-made-to-verify-police-material-560982",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T12:29:43.000Z",
+   "tags": [
+    "court",
+    "supreme court",
+    "complaint"
+   ]
+  },
+  {
+   "title": "'Relative' Under Section 498A IPC Must Be Strictly Construed: Allahabad High Court Discharges Woman In...",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2ktWTFSMGlWYmdDUXI1QUFza0V1c1E3ZnI0dXZQc1dHYTJhWEpYYzVFdUQwX0EySHEwU2VVWVplbFd3YkNyc0FxT01sLWV3VWJ5U2ZQWVVSbWJ1ZlZFclVBc0ZTOXd5YXVqdUhtWFBTSVZkWkxoRDZMQWVXUXJzdXFMSER1Ny1YVTZjaHlxSTk2aVA0eEVZTEZkU1VRYmpFVE5lWGdGLUctNVVaY0NYUNIBtgFBVV95cUxOZlhGZkc3M21tNlpoeV9yU0F4c05oVVh6VVFZV0g4U3hoSG5jcDRhVUZwdlpNS1lrR1pVZFNqUjBPUV85ZkJ2V0hWUGZMUWZfUnRYN3JnNU5BZ1dxSTVjeTByNkVMS212VGZiS1JJOS1wN2phZGpfYlNyR3k2ZmlacFg3cXlQUFItaGd1Q3hXNnZoX0ZsZ1lqemhqeUtKaTZMNzMzc3EwdWFPUG9xMm56aDJiVG51Zw?oc=5",
+   "source": "Live Law",
+   "pubDate": "2026-12-02T12:05:25.000Z",
+   "tags": [
+    "court",
+    "high court"
+   ]
+  },
+  {
+   "title": "Russia says arrested Japanese reporter was engaged in non-journalistic activity",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDBDTEVWZ1dUZDVTeXF6am5nSEZ4UnVkd3NvYWNobTFPYU5kdGtzcnZuZnpxbmJ0REF0c3JrRmtDVVhkNHJSWjg3OVlqYTJOZzlvUlNzWjR4a0xpT3pHUmllUGpIOWZUZDBmSFlya1JoT3NJeTBoSWVqSDJSUURHOFFPck50ZTRJWW9jLVlkTVpKS2UxR2U4Z09GT3UtUElXWUtNMGtDWHotRk1JSnpNTFpMT2JxZUZySmdudUxraWFocjQ?oc=5",
+   "source": "Reuters",
+   "pubDate": "2026-12-02T11:56:06.000Z",
+   "tags": [
+    "arrest"
+   ]
+  },
+  {
+   "title": "Courts Cannot Encourage Conversion Of Civil Disputes Into Criminal Cases : Supreme Court",
+   "link": "https://www.livelaw.in/supreme-court/courts-cannot-encourage-conversion-of-civil-disputes-into-criminal-cases-supreme-court-sets-aside-condition-to-deposit-rs-10-lakh-in-anticipatory-bail-560964",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T11:49:43.000Z",
+   "tags": [
+    "case",
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Apple wins UK court ruling overturning $502 million patent licence award to Optis",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQzlLOVM5NWtMZFVxalY3WlczczFrdTZpMGFPLVBia1hlRUh0RXVVMEhJazlhLUljekVadWcwZ2FNbW1EdmstZFNWcDlRQlRZV0Zucm83eUhuZDc3UW02dkNkNWotaXJxVTJBNk5td1dweF91U0ZIa2NMbk93M3dzNEhqLTFfMTlGNXZIaF9hT1FZTGRTSUxyTTg2Z1A4b05DQXJad0xyc001elhGckI5TFpzSHZmT1JGMkpKUkhTY3FSREM5d1FyTm9oMzBJTnRCekE?oc=5",
+   "source": "Reuters",
+   "pubDate": "2026-12-02T11:45:04.000Z",
+   "tags": [
+    "court"
+   ]
+  },
+  {
+   "title": "Will issue directions to prevent litigation year after year: Supreme Court in NEET-PG admissions cut-off case",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT0E1YmVWVkRGVENvdHdHOGZoX0xFdEZvdl9TQ0lzZGU1YlRSSmFOMk82Q0JXcjh3a1h5eXFBS2N5UUJjQ2ZreVFQbzZubjFQVDkwOWdRdDdfTDlEZGZrX2xFRDFTdUFYeFZTaU0wbUR5NzYtWWU5ay16NF93MTlwb20tdE5xcHMtdzBGdnlob1FFcllZLTlrZV9MQmNXbVVPNHhucnhpUVI3ZWZWU3Eta2FQNXl4b2JkYUhaZS0tSm9vWTc0M2xhNWFRejFtcWg1TFplZmp5dHg4Mnpzcnp6OEwzZUl1VUnSAfQBQVVfeXFMTkJENE5EVjVfWExyaGF4NGF2ZV8ybWl3NHUwZnpNWWZxT1ZDU1QyM1JqSW5laGs3TzZzbnU5ck1kLUNYckEzbHpQMzNlZVdTeTNRUTZKVk9sYU1qY2ZHenhGcGlETG9ibG9ELTRpQVA1N2FnMWxicWdrYXR3WFVHMldrekNXWUN4ZkVaWHBURmFZUTU3aTJVc1hZUEUtVXJDMWVYNXoyX2VSSHhpUzVWY2N3dXVEVm5GMW5FN3MyT1p6dnlZT0FSVkRfN29IZnBrbFlndTNNVUthaWxnVDhqTTQwRS16MVBXNVBJTmV6OTVnem5OTQ?oc=5",
+   "source": "Bar and Bench",
+   "pubDate": "2026-12-02T11:06:34.000Z",
+   "tags": [
+    "case",
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Post Calls Judges 'Corruptible, Jokers', Advocates 'Brokers': Allahabad High Court Registers Suo Motu Criminal Contempt Case",
+   "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-suo-motu-criminal-contempt-post-judges-advocates-560890",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T09:44:56.000Z",
+   "tags": [
+    "case",
+    "court",
+    "high court"
+   ]
+  },
+  {
+   "title": "EXCLUSIVE: Pernod takes India to court over bulk Scotch imports amid India-UK standoff",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBsaFBoTXhGVlhQNktLYlFKUURhTzRUVUlXa2VNQUdLcWJHUGlDdkE1dHVwMUdua0FoY3Q3dmdsQXo3YmttTlFvOFpYMm94eWx6dmJScTBHUHhPbnpWRHctQ2taSXZaLVFwUmxfRzJzUU1QM0xOLUtsUVd3R0xRZjZlYXlXMmY3dXVsbXNMLTlTSjlOWlNOeVlVM0lxVzY5NEJEVUJTcTFFbENFLTRlR0tkdzNXNkhseVppSQ?oc=5",
+   "source": "Reuters",
+   "pubDate": "2026-12-02T09:40:04.000Z",
+   "tags": [
+    "court"
+   ]
+  },
+  {
+   "title": "Supreme Court Orders Fresh Elections For Tamil Nadu Football Association",
+   "link": "https://www.livelaw.in/top-stories/supreme-court-orders-fresh-elections-for-tamil-nadu-football-association-after-amendments-in-aiff-constitution-enactment-of-national-sports-governance-act-560931",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T09:21:54.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "FIR Registration Not Pre-Condition For SFIO Probe: Supreme Court",
+   "link": "https://www.livelaw.in/top-stories/supreme-court-section-212-companies-act-fir-not-a-pre-condition-for-serious-fraud-investigation-office-probe-loan-fraud-kashish-developers-limited-560921",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T08:28:10.000Z",
+   "tags": [
+    "fir",
+    "court",
+    "probe",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "We will put Delhi in very safe hands: Supreme Court in suo motu case on women's safety",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUkl1dWxfVEcxV214Z0RaaU1ndXN6M0FrNWprWkZZYjdHVFdTVjh5cWZpdWhaY2x4S2U5NnAtWWQ0aUVCUGhSMFZ0VXhlX3lXb0VmMi1YMFZndWFuQ1pOY3RwZWR3T1NSRW5lUzRPeGMtZG9CM1NwZGlqOGl6SVdneVJjbTJnajE2T29rYlZVWWVYUFl1bXNvQ2hwVVZPQWZoNXlOeUFoMl9FOHNUclo2N3FqcEp0MTNr0gHGAUFVX3lxTE1mbHpWbTdrWkR5ZnZ5aEx4ckhFYldzNTM3eXN1dFAzbDhmUWRiNUFIT0VUQzBuaFJkTW9CanVkQW9UcjV3ekRvX002WW5yOEhaNWZSZkM5eGNOYVdwc0c4cFpGRndVaHVnd2FWaGlMNXZuZlg3VzdLdmF1YXplVWRtQ2l0aGt5YnBSRncxampnaTV0bC1RU0tPQ3o2TmNubmxIdHJXbERyQk1vazA2VkJrT1pWX3JyQUNzUUY3eUhySXpxY01hQQ?oc=5",
+   "source": "Bar and Bench",
+   "pubDate": "2026-12-02T08:23:57.000Z",
+   "tags": [
+    "case",
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Delhi Riots: High Court Issues Notice On Tahir Hussain's Interim Bail Plea In Ankit Sharma Murder Case",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN0VMQ3hpMzNSU0NyUXNkZklFZGlacWFOTkhRVnZyTm1QNmxiVmJQQ2V6Sk9OSTZVTTdBT19MdFRIVGhLa1pvdHhIYTVnYWxFVk9DVEtDNnpMUU9OSWlqSjFVWVkzekVyLWd1TldGTDJLUW4tWFVrc0tIRFJGMnFwUUVRZjJwSU9RTkVvTHZHckdKNkRSRmZaYnFENkhZQk55dy11bngxRWhOdm9RbGxMSEoyZnROZm5JVkZOSG8wZm5pVmV5MkM1X0JBMHpvQlFMc2psY2l2WmpGQ3EzcVBQdFl5LUJYeTdaZlJvQW5xc9IB9AFBVV95cUxOREF3ZDRRWDNLemdpZzZwcHNObnZQLW1kTllFSlptLTc0Y2dvbHFGSGRYVWRMRmlkVjJQRl9aMzlkWGU2RzZkdkgtUy13TDkxZnV3enY1TndybDBUTGlscFllNlNDdmFWVzY0LTNIVEM0NWFGUGpqQ29SRm9xbHBXMHhrZnRZYlNsTE1pVklLRHRuaE1HNnZhcDNjMEJhSDQyMDVZdU1Ec0ttNko4U19UOXByRjlWVVdXTkR6OGFJX2RtNEUxQ0dGakVGZExseXNyU2pWZC1JbmRNMWw4dEh3Q2lfMHd1cE9OcnV1OEJTWEtjNm5q?oc=5",
+   "source": "Live Law",
+   "pubDate": "2026-12-02T08:04:46.000Z",
+   "tags": [
+    "case",
+    "court",
+    "bail",
+    "high court"
+   ]
+  },
+  {
+   "title": "Delimitation Bills : How Supreme Court's Passivity On Defection Issues Became Consequential",
+   "link": "https://www.livelaw.in/articles/delimitation-bills-how-supreme-courts-passivity-on-defection-issues-became-consequential-560889",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T06:48:08.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Supreme Court Refuses To Interfere With Rajasthan HC Bar Association Elections; Lauds Proposal To Link Voter Eligibility To Court Appearances",
+   "link": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-interfere-with-rajasthan-high-court-bar-association-elections-lauds-election-committee-proposal-voter-eligibility-court-appearances-560902",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T06:35:03.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Supreme Court Refuses To Interfere With Rajasthan HC Bar Association Elections; Lauds Proposal To Link...",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPYVNXcUpCZW5SanBNbVdMRXZYaVZLeHMxWEY1Q09yVmpYNlp6YVp1NGdjckZNV01yY1RsLWljOGtSelNDc2psQkpWQ2h3RW5qZEYxa0FSMEhNTU4yV1JsZlM1R3lvWlRhYVJwQVJjaXJ6SUt1U0xJSFZUcHpXU29WaGtCRG5DNmVGbXgzZXZuSkZsbGlaMEdSekE2Q2thTm5hZFZ2cnNVQVItRTNuOHptVUh1aWFBS1oyb2JUbUJJME9seFlwSV9qTEQ5eXRoa1RnSWJlSFh0ZGtTWTZnTHJSMmtSSWNqLTRjNG84WnNHNmFrb3ByS3JoMjBUMHZTVlloazZhVXRpM3ZwYjYxNW9Bd1VPSkJKTWJrb3NmQXdDWVIzUnBl0gGqAkFVX3lxTE9oQVc1UEd5Mm9CNmlPbWw2QlZ3SzBvNXhtd1ZlcnBjSUNhbk1jbnFGMDlVQWN3RWNZd1lPS2UzaDFnNW1wZzl0YjJJWVRGSENpeXRTeGhCZFU3bm9wQmVSUk1iX2ZCTHc4b24tYUtmTUNsZ3h0V083azZXdGxLNUI5NHBvZnVudkVGd1QxS1hpcGdZMGYtVl8zWWxwcl83UnVYb3RNVTBNekd2TVNxMEVGd2ZRa1NKSWx0UktIWmN2cUNaY1pST0VSc00weXVyU1pKRnJwejdNUFZhVnhaRU5Mdi1GWGVDLUM2SWp2OFlFYWRfZGFBWUprWU03NlZMR3lYSTA5Qi0xa2xZN25pTUR4bjNwNlhfd2NUMHZoZ1hqdjdvMWVDWnpWdVE?oc=5",
+   "source": "Live Law",
+   "pubDate": "2026-12-02T06:35:03.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Delhi High Court review of suitability of 6 district court judges sparks concerns among judiciary",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXFIQ2IzYTk0cW9jVV84aUoxY21YMFNkcDdNWkVIeGxPVVNLSnd0WlBwQ2R6MUpKeHhITmZsSXNUaDlfMEVOYUZMZGpqN29fU3N2TEJINzJjR0ZpeU9keHZXRlY2T1d4YVhaUVg5YTJ3VnY2S09COVA4LW1EMTBhN215TE9RTEYyX0Z3T3R3X3ZxVGliUzJKelRLcFZ1Y2F5Z3dhOVZEXzFCSGtNbHVQWW9yWWdKc2V4MXJDUVZhdE9jVHJ3OTk4a3BR0gHXAUFVX3lxTE0teDhxaXpzX1RTczZNVFU0QVZFUmZnZkxXQUhJUTZmN0tvUEs2aTFGc3N3SERmczVkSmhZMGxvNTladE42blgwMUFWZEpaOG0yMzhtaGhqRGlaUnkyNWp2VnJxaTg4WllmUk9rLWc3TkRtOWFGQ2R1Nm1wVmxMalA2Tk9EWUVvbUhXSGpWLXpZMV9xS19kYnY3ZVUwMFVJQlg1VVlHQnN3THZZMmJhR3o1dlJVRExJdUJpYk4yY3JzSWVoMUNESV91aDZ3VGxrQ3NlaFhna3NV?oc=5",
+   "source": "Bar and Bench",
+   "pubDate": "2026-12-02T05:52:56.000Z",
+   "tags": [
+    "court",
+    "high court"
+   ]
+  },
+  {
+   "title": "FIR not a must for SFIO probe: Supreme Court",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORVJPYmVEdWUxdmxEVzlqYlFTUUdMNEdKSlh2Y0pDSEp2d3lPQ2V5eTdfMmZVbWwwUkVjTzhBQU5fUHJ2MlJNcmtNY0ZKcTN2MFlDUlBqbjVFeVUyYThfcEdxdVkxak8wNWhERGZUdERxVjBsREpSbG5TRDNad0VWSDd30gGPAUFVX3lxTE9qUGVISGdMUXZJOGNWbGt2UzRlVjVPMUNYX2NTX1dfTl9iTFo3dHd3M2VENHYzSmxaNjJjYmx0MW85VDZlRldUc2xuWVN0ZnZDOEVsQmQySDdVaElGU0pIV0FsdlYyem5oN1lFTERlZTBoUTFDeVQ5SEt0Tm9Sd1ZTTHRhRU9XVHBSOUExNEpB?oc=5",
+   "source": "Bar and Bench",
+   "pubDate": "2026-12-02T05:52:46.000Z",
+   "tags": [
+    "fir",
+    "court",
+    "probe",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Supreme Court Seeks Centre's Response On Plea To Block Website Promoting Suicide",
+   "link": "https://www.livelaw.in/top-stories/supreme-court-seeks-centres-response-on-plea-to-block-website-promoting-suicide-560887",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T05:29:25.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "India weighs system to authenticate court orders after forgeries led to website blocks",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHJMY0h6N3A2X1gtVUlta3JCcklQOUdQUThXVGE1dlFCajNiOTdtMW82cm1CU29pSHNoM2hOcG9EcnNqR1pnWEswS0RHZUExOTZrcGNmMzdIUlZEMWVfWVNCOEVRcEh0cFNrNUdxbEtSaG5jWkpHT1kyVGZwckdLQ3lMRDlNMUVyaHcyWUYxUlptWl9jb1BWV1pZdHlRaVp6YmUxaG9NYW9RcFV0Mk5md0ZsYjk1ckhQRUVHT09ZbGYwNFA4YW5fdWJqSC0tUQ?oc=5",
+   "source": "Reuters",
+   "pubDate": "2026-12-02T05:21:00.000Z",
+   "tags": [
+    "court"
+   ]
+  },
+  {
+   "title": "Supreme Court Imposes ₹1 Lakh Costs On DDA For Withholding 87-Year-Old's Pension For 35 Years Citing Missing Records",
+   "link": "https://www.livelaw.in/top-stories/supreme-court-imposes-costs-denying-retired-employee-full-pension-560862",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T04:39:07.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Supreme Court Imposes ₹1 Lakh Costs On DDA For Withholding 87-Year-Old's Pension For 35 Years Citing...",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWtLMDNEYjB5QWlxeFF6TzlYMVVDZ1c2WlJnODVRaU9PLU9RdlBZVEp0UWxka3ZSNFdlYlEzSnF2UW10cXFWVjFqN284bUVzNk10b1JlLWZJSmh0VzRjUUJ5cFRuV3lydHlIWEg5SUo4QUxzeTZNS0p2Y2pfaVJ0bGJZV1QxQURKRGg0TG81Sjhram1mQnQwX3hhekxEa1p5WFBlejJKU01TWnfSAbABQVVfeXFMUFhvVlV2NzVLdVB0THpoVmhGUUdMeGJjSUtZNDYtbGRDQ2F4M0stUjEyQXE5TGFhbTdJWDdYYXpwSGRxYnl5X29ZSjJGZkhBQVc0QmpFMHp6azBKZWRVNjZqNkp6bldXSWlmdVpBMVZqVFo3cm1EU3Q5aHdrVVdrNHIxWExSenk3amw0MlllWDJXM2ROc0VVMVZUTUsxMm8zelNEcGtZQXBfcnd5X1VaTnE?oc=5",
+   "source": "Live Law",
+   "pubDate": "2026-12-02T04:39:07.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Teachers Must Possess NCTE Qualifications At Time Of Recruitment To Claim Exemption From Teachers Eligibility Test : Supreme Court",
+   "link": "https://www.livelaw.in/supreme-court/teachers-must-possess-ncte-qualifications-at-time-of-recruitment-to-claim-exemption-from-teachers-eligibility-test-supreme-court-560856",
+   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
+   "pubDate": "2026-12-02T04:22:29.000Z",
+   "tags": [
+    "court",
+    "supreme court"
+   ]
+  },
+  {
+   "title": "Thai court upholds acquittal of ex-PM Thaksin Shinawatra in royal insult case",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzBJRVgxWloyWmFTR0t4LThEbl9lVGd0Sm1rZ0xxeVpsUXd0V3FlT2VtWXQ3VUs5X0lCc0UwOVpYNjhVeHpiTE83TTZzY2NpdTFzSkt1WTJIRmVRVXJJMUUxZjNrRHU3QWczOWlIMi1sQlZBb0dvUFJibndvRUxNUjI0VHB6ZWhtUUNIQ3ViX1BTTFRUWHJ0ajZaV24zVTlPc0JuSFpicUU?oc=5",
+   "source": "Reuters",
+   "pubDate": "2026-12-02T02:32:00.000Z",
+   "tags": [
+    "case",
+    "court",
+    "acquit"
+   ]
+  },
   {
    "title": "SHRC orders probe into man dying “unknown” despite carrying identifying documents",
    "link": "https://www.thehindu.com/news/national/kerala/shrc-orders-probe-into-man-dying-unknown-despite-carrying-identifying-documents/article71765985.ece",
@@ -40,580 +608,6 @@
     "court",
     "ed",
     "summon"
-   ]
-  },
-  {
-   "title": "Supreme Court-appointed retired judges take charge as administrators of Thirupparankundram temple, issue dress code for devotees",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-appointed-retired-judges-take-charge-as-administrators-of-thirupparankundram-temple/article71765077.ece",
-   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
-   "pubDate": "2026-12-01T16:39:56.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading Hearing Clips",
-   "link": "https://www.livelaw.in/top-stories/supreme-court-suo-motu-initiates-contempt-proceedings-against-mathews-nedumpara-over-defying-bar-on-uploading-hearing-clips-560827",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T16:39:32.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "'One Judge Says Something, Another Overturns': UP CM Yogi On Allahabad High Court Quashing UPPSC Results",
-   "link": "https://www.livelaw.in/news-updates/yogi-allahabad-hc-uppsc-exam-cancellation-recruitment-560844",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T16:38:19.000Z",
-   "tags": [
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "Karnataka offers BTC 29-year lease for four-acre premises, seeks withdrawal of court cases",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-offers-btc-29-year-lease-for-four-acre-premises-seeks-withdrawal-of-court-cases/article71766202.ece",
-   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
-   "pubDate": "2026-12-01T16:37:10.000Z",
-   "tags": [
-    "case",
-    "court"
-   ]
-  },
-  {
-   "title": "Supreme Court firms up appointment norms for DGPs",
-   "link": "https://www.thehindu.com/news/national/supreme-court-firms-up-appointment-norms-for-dgps/article71765867.ece",
-   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
-   "pubDate": "2026-12-01T16:22:45.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Two rowdies facing several criminal cases banished from Vijayapura district",
-   "link": "https://www.thehindu.com/news/national/karnataka/two-rowdies-facing-several-criminal-cases-banished-from-vijayapura-district/article71765930.ece",
-   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
-   "pubDate": "2026-12-01T16:15:29.000Z",
-   "tags": [
-    "case"
-   ]
-  },
-  {
-   "title": "Karnataka High Court rejects plea for demolishing old taluk office building in Udupi",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-rejects-plea-for-demolishing-old-taluk-office-building-in-udupi/article71765521.ece",
-   "source": "India Latest News: Top National Headlines Today & Breaking News | The Hindu",
-   "pubDate": "2026-12-01T16:12:06.000Z",
-   "tags": [
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "Special PMLA court declares Zakir Naik fugitive economic offender",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWXF2N19zZG05ZnhsSlp4VEJfZjVpN2tWX2pZdkZWOHUzem5IVFhGMlZXTmxaQm45RHJXaTRqZ2RUc3hodnplb2I3RkowV19OSXZsZHhmdzRzdzhIbjk2dXJNX3kxSGZveE43dms0RG0tckJrUkxfSG54bk1hdHNPcVFNWFF4QTNJbzl1SWd5YTVYMzBqdjZpdHVOVGtfVUVVOUJELUlwelFwN05hMW5BbmVFUHB1YkY1WjdJZFA0cmtvRXVDRkdHMHJ0LXZXbmdFWjdEZnpB0gHbAUFVX3lxTFB2T2dmVThOTk1ma1Zna1Mtc0I2RGx5azM3dVU3Yng4SzJWYVhtYlg0bmFYNjlMNnJDdDJOQ2dWc3NUczh1VWZqOHpVeThDazFDQnQtLUViWDJYemsyY2VmdWRnN21PODFGSUhHbDEzM0s3Yk5XTHZrQk5ZZUdtYVk0UjExNWk1X0taZkw5RWczV0labDhiU010TXhyXzRYWHpSUjZpak0zS2dSa3hMLWdTUkVWSTI2M1ZNVGE5ZGFsaXBLMTI4YU1majRtWDBDRGNUY1o2MmU3eHNYNA?oc=5",
-   "source": "The Times of India",
-   "pubDate": "2026-12-01T16:09:00.000Z",
-   "tags": [
-    "court",
-    "pmla"
-   ]
-  },
-  {
-   "title": "Jigisha Ghosh murder case: Delhi HC grants parole to convict to approach Supreme Court against rejection of appeal",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUGp3SS04Nmh1VTk5TEp6aEpJNFZ6RU5HS0R2bkYyYjVfRXRCU185N2hkOWFqWVZkb3FHZnoyMS1SVnFfbmRHY1ZnRDBwcXBnRmdVV1ZNd3lCaWEwN08tWWZWaXg0ZUJKYTZnOHlLS3hMYTFiOTZiUFlFR2NTOHNVX2cwOHNiUDkycE94ZmYwd291Ty14aW5sSHl5UURqZUF3bV9OUnBETnA5N2RpWWFHNzhCTkl4eHJJUFRRRGNiLV9hRndnUjdkOFVZSkJ5eDY3b2huMWJDek1TQ1ZtU1NqVUxxVElaSVJKZlZDaEpFZGxlWGxmTnhESmFidmhjTGVoSjN0SzVIWkk2UzBQ?oc=5",
-   "source": "ANI News",
-   "pubDate": "2026-12-01T16:02:00.000Z",
-   "tags": [
-    "case",
-    "court",
-    "convict",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Four arrested for making country-made bombs in Vanagaram",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOXzZoREhpcjRQczY2LUJwV05FLVYxMkFFU2laSG11eWdwWUlVdExaS1U2Nks2cFJhbFZFRHpkejQ1b1JOSjY4SUJ2TzFPLTBlMmphc24ySG41V0F3WVVDNGlDQjRvdmxsczJnNkwxMHlyZWUzNDd3MnpsZ0txZzdhTkhQSWl6SWRLdEp2VUpRd0xNaGpVUGNwZDdYbGxTTExnbFBTTU8zRGJvamJOX3NYd2E2RzZnTVRZaEdITXpR0gHEAUFVX3lxTFBtaTVpNl9xREdON3BKd2VzbWxnVEZ3S1RvV3NTdnIyWjVZRzB3MWlyNEU3VkkyVHFRZkh4TE14ZE9oR0kwZFpwc193MktkVVpOdFR4bFd3N0tPZjZPU1E4RXhic0ZOTm9TREJScWVuck5CdEswVUoxS0tKbkhrN2lWZ2ZWSE9CVHVBRzhCMTdjWk1Keks2Y2N0OHN1NUVtejZBMlNoR09JTElXa29iUWpOZ3Y2VTEzcDZsT2NlRm9fT3JRYTc?oc=5",
-   "source": "The Hindu",
-   "pubDate": "2026-12-01T15:56:35.000Z",
-   "tags": [
-    "arrest"
-   ]
-  },
-  {
-   "title": "SC initiates contempt of court proceedings against advocate for uploading court proceedings",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV25sM201OXRuZ0lwR0RXOVQya0YyZ2ZfclZPdmZfMkk2VjNUalFYNnJ3ZXg1QWktUWF2RThUV2RYbmxZMHRCdGVOVWUzOWxObTA4UU9KWm8zTWFnbl9wQm5DQnhfNUlXb3BYRkNVOTJlRTJOQ0ZyY1BnQ1lnaEh0ZzE4dlpZNHd0dTZSN0JVSHltREFCd1JqMnF4dDBZR0U2cE04aHhkSEdOWWdlVm44cFpnUGs3OUNMdHpkcE9GUURyN21u0gHKAUFVX3lxTFB0Ym02ZU9VRkdiUVNHN3Q1WlRhXzIybFd5ZjJYM0tpWVZEeXRLdF81bUh5Smx3OW13aXAyQjB6VTM3NVRqTFJkV3haM0x2TWNpMTBKdDVyTmxiamVaNm9yWnRoc19uN3hZbzM4VFJLR2Z2U0xzaE5ZUTFMZlhqcTYtWUJDbjNzTkNNQ19RZjRWUktSSGdiWnVPTDJ6SWpEOUdpT2NqcjNPVE5OakJWeDh3ZTVYd091VnJ2b3VHcEEzUDUzMWhCeVhqVnc?oc=5",
-   "source": "ThePrint",
-   "pubDate": "2026-12-01T15:45:03.000Z",
-   "tags": [
-    "court"
-   ]
-  },
-  {
-   "title": "MP High Court Order Indicates Use Of AI Prompt",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOHh5NnpsVlRMM0N3NVBGakRjMk5TRDAxa1dQWk9NdzlMSl9Nc1ZZRE1nNDgtVEp6VDRqZUFpWXRJeFFxWmcwb1hKN1lnaTR4amNUSmZFdjZkVGs4cmtiZ0hlclpqUi10VVFneF9OUlBtU3NyaXFBRzJqUEdlRDRBZTFvLVF5RXBOU3BiZUlmdXd4UEE3bzBSWE9OWFYtbTZVR1NuLWRkRk1oUXZVQmFUNmNDblZKTHJwSF9xdGdJOFNzOVZMU1HSAcsBQVVfeXFMTkRKeGMyVlRJVVRRTmFIUUhaWTR3N0ZzcG9pTUpJaVZrSnBQSmR5RmZYeGFOQmZOTmRJVDBINkxZcnR5TU94Y2xKd2RpdnNPcE9aMm9SU2t4bXM2SlRFY3NCMDd1VFdhQ2hnSFgyQkt0YkgzRkoyTFBtblVrVUJRREstS2hMS0FiRm9xYnVCZGtZOGNQRTJ6djd1SEZFWXphQk15OERnM1p5TXhIQ1JrU2dyc3pveWkxc0FYRXBSUnJvY01YRUcwbno2VU0?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T15:41:14.000Z",
-   "tags": [
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of Singapore Accused",
-   "link": "https://www.livelaw.in/top-stories/supreme-court-article-21-right-to-travel-abroad-available-to-foreigners-singapore-citizen-9-criminal-cases-allowed-to-travel-560831",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T15:34:37.000Z",
-   "tags": [
-    "court",
-    "bail",
-    "accused",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of ...",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbG5XNXhPQ1FURmh0dU5oZGZhTUVuQzZWbG9RZVFPa2RnRUZSUG5zQUlvXzZlQ2dwZk9ONXUzRVhYRGZEZnBjQzBKWUZCclhCa1NXLTg3cU1lTFA3LXI2OFE4UjdhaVFMZGZES1k1TjBJNmpiUUJxOElmTHhqSnlkM01JZmFuMVAySGR5UW0xMG1qcEx6T0FTTGVCejdEUXl5ME1tLUVqXzBMMzVwTEwzUV9kcUgxYk9rQkR3WkVpYUZzaVBpcnBRMlNoS2NKT3F5ZTFmdi1lUFJxNkU3b0pKMmdmT1FyZG5aaUxvMWl5bEZSWHdfTlNlTGRB0gH_AUFVX3lxTE9nUW9yc0VFa09CeEE1NUNZMGhITTNpS0VJdHBHUkVwWGZ5YXVXWVpiLXhxYlZTdmFaTVlieDVrSHNiZzI1UlBnNzBCZnJlZlhBLTFoTEx5c2N6US1FeXJoYmdnSGxJWUlRWW1INzRDcmJoeVF6c09YZzVrdXZpVlpnR01UeTloX2x4Rk9KeWpXOVA3c2pMOFpyYllYOHFULWFuSzJBQ3BJbktXbFlBM1RmZlN1b2hmSFM4YTBhNEJCOHRwM2t6SjV1cF81MHA4NEdrajU1R3R6d29Ha2x5SFdfbUU3YVlxVDc4V1RMek5pTkpJckJnaDhDTUpfUlJiQQ?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T15:34:37.000Z",
-   "tags": [
-    "court",
-    "bail",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Delhi Police says no grounds to register FIR against ACP Vivek Bhagat over journalist’s sexual assault complaint",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcmZhYk1ETWNFWmZFNkJZVElRdUZFZ0IxMkM1aDhpTlBNMGMxVnFjX2s1TVVISm5sRE9uZ01hU3NVU0FZb0JEeWQtWi1BRFBnaUNySFZpVFpxd0dfajByY1VwZlcxN1N6UXdPeWc3blhmcFdzb0gyYXVpUlBzV09yMktnOTlubXotdW53LTdXRXRJbm9wTlQyOEZ2dHBLS0dxLVd6N1V2VU1WN1NYVnhOS0xaclNSLWZ0SWtoa19hSlo5ZDlmQnlyVlBuYmR3ODlPM3h4bFJIYmlwczlDOWtSNEt1dkZnTERnYlh4NGZnWk9lRU14d3d5TWlzN1JwVkNFbl9WUFRLNjNuZXM?oc=5",
-   "source": "ANI News",
-   "pubDate": "2026-12-01T15:28:00.000Z",
-   "tags": [
-    "fir",
-    "police",
-    "assault",
-    "complaint"
-   ]
-  },
-  {
-   "title": "CMRL-Exalogic pay-off case: friends of former PWD Minister summoned as witnesses for now, ED informs Kerala HC",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPR2JiVzVxam9VQkNNaHdoR1Q4TU9xT0JvVDRSYWVZMVRYS09uSkZDaGVuZ0wxdHdhTEZTaGJaMFJNYm5oTVgxSWJnQzV2d1JkTS1RZFRJQWlRSXppbEU1Q2ZMQUN6V0U0Y2h0d201U25MazhyRjZLczZsYUZMcldUUWVqZGFwTTk5Q3JZRExhN193WjNVaG90eFdWTXhhMmhZQ0JQc1Q1UG5JSkhEVm50bkhJYUVJVm8tcGZkWHg5V3FYMFBPUWdZT3VxN3cwRnZtTGFvNlluWVJzeXVLQ1pWSHM2TlRTRDFncnVLNnAxbElLbDJZa1FwbVdlOXJJRGVuMUI5cNIBiwJBVV95cUxOeEdheXdQQ21BSWRFMlAxX3BNN1JjN1VGNTBtWFMzWW1lZWw5UmU0Zl96bGhMaUQtS1AwaEUxVGdPSF9KUWdIV3pSQ3p4cktDdDkyNXBjRk02R1R0V2pZT2ROR2h5OEdEdGFKalF5bWJjNFF6bjVOb1lZSURxckoyRDJKYkNfY2JNb1RtUlNPeW9LejhLQk9GMTQ3dXlHS0p1UGo1N2diQ051NWo1cWYyZnVaTlVNNFJOeDYybGVGbGlJNy1YLXlnY2JvdWl3VFB0c0lDNFpNaVNReElmOUNsTWMxUmVObWc4OXcySTdoZUhzc3NTam53TWktbVFpSjBlVG9FaTN5c2xmaXc?oc=5",
-   "source": "The Hindu",
-   "pubDate": "2026-12-01T15:00:31.000Z",
-   "tags": [
-    "case",
-    "ed",
-    "summon"
-   ]
-  },
-  {
-   "title": "‘Just like old times’: Roger Federer and Rafael Nadal reunite on court for first time since tearful 2022 Laver Cup farewell",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNcEZaeG1FanVTdC02STl1UFNDWVlYc3VOR0FqOVNZUHpZME5xRGp3S3ZjRjBZXy1uVDJkVFZiMVM2RUlIZ2VMeTJWb0l5aGJETUR1ZHZVQ1k4WHBySW1xbHd4X0dGYUxzUExxak45WE4takFJVlNJcUtEN0IzcFdtVDNCekp5bXN6Sk1RYV9tWjExOFY2SzE4UnlHWVNTa0VuRW5MdURwaG40bTdsTVRvTl8yMG5LN2VEZmgtd1Jpdk1GZ1VIbUdzenhNQ1NHNnNUN0w0dFc4NmVzY04zNFNiVHBEOVRLY0VSNnpVcW1oOVYtVjF0YzhYYUUwWlFRQ1ZTNGgydjNoVHFEZlNsczI5OGNaTlZBU1BtUWRMZzRaU094TlhmOV92bGdGNG85ZmdwTlE?oc=5",
-   "source": "The Times of India",
-   "pubDate": "2026-12-01T14:56:00.000Z",
-   "tags": [
-    "court"
-   ]
-  },
-  {
-   "title": "BREAKING| Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over...",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaXFCN1FRUWJUNmZNQWhCTHFmSW5lUVJQcWN5LWJWS1dYcUZqUXZuMl9YRzhPSlFRRDNENHJpcFI3NFBBb0xLWV9YYnp0NjJmR3B0N2tQVVZIRUhqVDkxcjhsQ1o3MUhodFVoZUcxZHdxak40TldwVkxYYURHNDZyZml4TjJpUzhjeDRwSU43VTJnQ0VHZ0RLY0VQNkQ3VDE0NjhHNG40d1c0SjQzTTc3bVN3U2ZhVVV0UDFqa3Rsa3JuZU4xYlRUUkFQdDAtbUFqc29DMGF6bzdFbDdNRU5TbzRrTVhBaEZ6a3ZtRU1zSERmc0JJR0FmMNIB_gFBVV95cUxOU2QyMlJabFhwS1JrSVY5emZJZHdINzVobUtJR09qVUFKSmwwMGFUZzBLcW11TExhRjFRUUVxYTE1Y2UtLURxNkt4RTR6cTBhU1BhRzZvTnhzUUFrRkEtdlJVN09rTEpnSndLcEFZT0ZnZThwaWRfRUVKbkxfUXpuVXkzdVhGWjVWaGlCTm1DaUVrWjFjUHZsdEViTGxHcmdxSkNCSWM2TFB4cjlrWEVMb09YX2JCWHpNSXR1d213aFBwMVlDSi1uMVoyOUF3ckd0UnAzM0gyYWZ1cV9XT0NVcDdVV1hkWmJfY1RBVjhzaFhwTkRBajZaWGhiRGJ2QQ?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T14:55:22.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Response To Corruption Allegations Is In Discharge Of Official Duty; Prior Sanction Mandatory U/S 197...",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQN0oxclNBeGZjOEJ5N0d4bEZ4bmVqYUp6NTJNX3I3ZkRTeE1vLVpIUXlvR29ycFZzdXdWUHEwZzlXV29UZmV2U3dVUjMyUEh5eVp3ZENfa2xXT085QkdxMzVIWVpqaWJPV1MtdkJaZjJfRnN5dUhCVDlQZFdwQlVEdkNlUmUzYWxmRUJMdUpQV1FGckMyLU1JbnE4b1hCMmIyUzJTZkpYSXhCWkJJZ1V4LWFDQmlJODh0YVZFZVRna0RndzdHUzJzQlBNX3I3NGpkeHhhNzU0OE9rT3R1YmMzUzlOR244YnRsNlo2VWJiOEpiYTlKRW5tbGhDX1VMNmpwcFJXZmFnYWtvZmpCbGsyVGdXTGNWNWlSSm9vZnA3RG9FUmZBSmZWcHJldjRWVXJRX0dlRXZhaWZuR0tr0gHCAkFVX3lxTE11dEVZbHVqRy1nRzlRaXZ0Wmh2VzBsdklWQVp0ejRqbnBqLVBWaDdacksycWNnZ3hlWHZzTDdHc1lvaFdQTVU0amtQaUg5MUZQOXZUaHRNaGVGQXBxaHF2aEszWFVhdElEdGQ2RUY2ZHY5WXV6Tk1HcEdVTTFBS3RKOEk3QlhqalpCUkhvdFMxdFMzbTNlalJRU1NxZDFxWXRVS1docFFWbGtPUkdzZ1V5VnE4S2NiZE9scWI1OWdKbEtPNld3T3RnWUwxUTdKdms5cUZEcGgzY0w1d2RzQzZFS3NGZnhTVEstcWE4eFlPaEwySmdJV2hKNWxieVA4QWtPZFAzZGhwMWl0RGhJeE1TOEY5bGlzaFloYml6ZE1ia2dUSUotVVFrbmVZbVhHVmpsM0h0Ny1BWFBoVDlOc2EwUmc?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T14:50:22.000Z",
-   "tags": [
-    "corruption"
-   ]
-  },
-  {
-   "title": "Kerala High Court imposes ₹3.5 lakh costs on man for hiding earlier cases to mislead Court",
-   "link": "https://www.barandbench.com/news/kerala-high-court-imposes-35-lakh-costs-on-man-for-hiding-earlier-cases-to-mislead-court",
-   "source": "Barandbench",
-   "pubDate": "2026-12-01T14:44:48.000Z",
-   "tags": [
-    "case",
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "Karnataka High Court judge who had raised allegations of transfer threat in 2022 retires",
-   "link": "https://www.barandbench.com/news/litigation/karnataka-high-court-judge-who-had-raised-allegations-of-transfer-threat-in-2022-retires",
-   "source": "Barandbench",
-   "pubDate": "2026-12-01T14:19:56.000Z",
-   "tags": [
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "Supreme Court Dismisses Plea To Declare That PIL Judgments Can't Be Binding On Public At Large",
-   "link": "https://www.livelaw.in/top-stories/supreme-court-dismisses-plea-to-declare-that-pil-judgments-cant-be-binding-on-public-at-large-560825",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T14:15:52.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Jammu & Kashmir And Ladakh High Court Monthly Digest: November 2026",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkV1THE2THN3WVU2a3kyWjdoMnNVXzdvYWtCbURIZ1NrS1lkcTRtNndoU3g5WEJnSEt5TWg2ajBUcTJxT3FYWGZRNThWamlaTW0tbjFfTHV5Ykt5S3hZajRlemVxaFdWT2ZTZGpneVFTSmNfcmdsT0VXQjNOakI0U3d1a201V29SM2tqUjM2V0xtaUIwclZSUFNCejhPNkVXcF9oODhzNWlNeUs0a1E3V0ExTS1vOEc5UExaQTFCbXLSAcYBQVVfeXFMTlVjamZ6LU1wSXc5dC1ERjFSN0V1aWFsZWtsVEY5TGpXYTZxeFcwVzc1MllZN28zVXc4SHRvVHdHQzZQdDdSRUUyb01Fak5YV2tVVzE0NFh2b1AyaWh2eF9QMXExVmo2MDRuUFhDeDE2U01KTVIxVF91aWVZZ196NUNVYVRoa0UzOHhFaWU0LVV2NEt5d05DUm5lVUNMYmdxcVE4X1dkVXJ3WkdCU0JRU2VES0swZGdPd2VWTXdBUnVRZmJ2cU93?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T14:05:54.000Z",
-   "tags": [
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "Periodic Welfare Visits, Phone Calls, Nodal Officers: Karnataka High Court Directs Police To Develop...",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdW9IeWJRUk5jRXFDd0tJV05tcDRtbmd4ZmJXVl85aVo5MVpSLWFEQ3lpQjJxMEFDMkdQbTUxa1NNeVNTQ1ZLSHlIemxwcm5LalNWa0tPOWxYcS1lTXkwRFN4ZWJsRGZGWmpGRjlEeWhGSDdpbzNDclJkZE5zXzJsZWo5TDNpeDE0a09BdGc5ZmxaLWpHaGxKSnJUN1VNVlh1U0I2WUM4dTBhdk1KVXg0UnFYcnVmLWlSc0NBNENSSGhHOVJ4dU9pdWFQUDIwX2RscUx3MmxUNDE3VlM2UlVmOHpvOUNHSFBV0gHuAUFVX3lxTE5tLUdjbzllRzRpRFZPN2p4OV9qbHNHTnFCb2hvdk9PWnEwdS1qOTBaWlZ0YW1UWFd2dUxHVWNNT1BPTkdoRC1vdk9oOHdFdkpzMnBOcHFrOFJjVS1EYjlLdlRZczJZR2lGa3BGdHJsd0FxUlg1UDlxaUVTWkhvdVF5WnJwazBmQWVwQXhTalNDWTA4VDN1WlJLVXhjUGpMenFtaTZsdU1qSUx0MVVOamw4QXdPc1hMREVqNTRnNnEyNDNvbTlBbFlaby1Ca2JUUVdkUlJiWDczSG1PNENhRm5qS01ENkNucTZfaUJaR3c?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T14:05:05.000Z",
-   "tags": [
-    "court",
-    "police",
-    "high court"
-   ]
-  },
-  {
-   "title": "Man uses religious posters to disguise sale of drug, arrested in Bengaluru",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN1FQRzZxbHpEcDdFSmRPYlJiV2pCZTRxZXJCYjhtNjlNOGdiQkJSWHJ2TUtheDNENkRNV3p4OVNTcC1tc2E2MTFVbnpjNDQ3OEw0aE9wSDdFNTBzdExLN2VRb3N6VzRwc2NtMDVmLXcwbFpaYXF4WDN4bjUxYnllMkdyelBmNzBuYnZzcHNmRlVVMXQtZjdYUTV6di1xelNUMDk2clo5Q0lQV0dScWxuUHpNQ3JDX2pxVmNTY3E2a09qby1UY09wcE9pXzZ6V1AyMTgxM1YxQ1NFd9IB4AFBVV95cUxQcTZyYzBfTEtlNjdDSHhYY0hzTUpuZTg2NEFRRnZ2Tm1QUFBzbTE2MzQ4XzRpQ1JKdXFwdklHMFNvV0V5VUZ5czhDYlZjeklTMFdqNkRWRWFPRTh5V29fT0FzakRobU1SWE82eWZCLTFYd2c5NjlnbWhYUTE4MWowS25PMlBKTXl4VDNZQlBKOXhKeWpJcnJIY3NaNjVVQVZMS0dWWDE0OEhFQ2E2SUx6Zl9EaDNSMm44MTJJankxTDItdURwcUd1Wm9OR1E2VmM3Wml0NE1qRkNSdjViLUZ4dQ?oc=5",
-   "source": "The Hindu",
-   "pubDate": "2026-12-01T13:56:04.000Z",
-   "tags": [
-    "arrest"
-   ]
-  },
-  {
-   "title": "Woman Journalist Wanted To Become 'Famous', Accused ACP Vivek Bhagat Of Sexual Assault To Gain Public Sympathy: Delhi Police Tells Court",
-   "link": "https://www.livelaw.in/news-updates/woman-journalist-wanted-to-become-famous-accused-acp-vivek-bhagat-of-sexual-assault-to-gain-public-sympathy-delhi-police-tells-court-560821",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T13:55:02.000Z",
-   "tags": [
-    "court",
-    "accused",
-    "police",
-    "assault"
-   ]
-  },
-  {
-   "title": "SC issues notice on ED plea against Delhi HC order on PACL-linked assets",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUGJ5OGJIREF4dG03YXRZZDN5QkVVNmsxa2swc2xGejdiSHlYeThEQkY1RDlIZ0RpT0hJQzdzXzFVdUMyTnhxSkZ2WFBYVzFYajVWTUhyRVQyY3JDRVIxTkRFSTNNTXFudjZya0d1QVRxRW5teVhodG5CeWFUcGFFalloQ2xaT3ZSR09YeTBBS19kM19YcDRYQ2FzSjYzd2NxYnBacmlJb0M1Uy1NZXpLeTBzX3lScXhpSTVrclVKUGVwSjFJMFhrcHdROVgwM2VIUms00gHYAUFVX3lxTE4xYkJKU1c2ZEFUdlZtVUVEYnNJRWVmUkFKNkQ5VmhzQTR3Z2xONEtRZVMySzJ5cHdObElHb183aDdaNTBOTnJPd1ZGQXlycDM0WWp6c0FtdlJnSVdhYThUaDlZM0h2YldTZlhFZnNsMXQ4dTZManBMYmtOa1NqTVZGNHBIa2ZpUzVvbWFDMERsYndkeHF0SDY2LXZsM1dabEYtS25Oems1RnlWZy1TLVJBWHFPNS01alZncFhwRi1PRURZQWJsU2M1TmhzVEkwaWE5RUJGQ3FfTw?oc=5",
-   "source": "Business Standard",
-   "pubDate": "2026-12-01T13:53:21.000Z",
-   "tags": [
-    "ed"
-   ]
-  },
-  {
-   "title": "National Commission for Scheduled Castes has no power to direct lodging of FIR: Delhi HC",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTUI2SGZEb3ZEMmw2Q0oyWmJKVlY1QzEzS1d6VDI2N3FzTnRsYVhjTHpqTGFZSUpHVEl0cHl6NXFZY21ZN3pldUJqaUZfMC1NTEdpQV9hajh1Y1BtREpBX3Fpakg0bTQ5UkQ1S0NDNUdHSHE4bDM1cmVZSUthcktoN0twakE4aE9FekpXT2ZLSkFXMzFUSWl4RlVoT3ZqZExpMFdDUFc0M1VaM0pmUksyTU81RC1NNDdVUVRXWTJUMXhNYVp3RUp1cFRkdFVrR1M3SXJCadIB4gFBVV95cUxON0ljOEo0cjE5SjlYQmlhNU9XQjc5Qkk3TVJUUlBabGJFZGRqbUw0UVdmZ3MzS3BsXzN5UFdwZ0ZGWHFCMTg5cjVCQVZnVDVwMEJ4cUJqTm0xY0pUcDRWT0IzNDVEYzEwNTJuMTVnSnlGNm1qbWptX281aWhIMy13UW9RazZEcl9PN0dlaVR5c25Jc2V2eTFvOWFrX0dvUmtGbkpuNkdSQTgtNEFKYVRZZGFVY01yRzNweXh1cERDUjR3NU9fS1JpQ21jbTgyRlBnOHZSdUJDdFJIR0JLQ1pZLXR3?oc=5",
-   "source": "The New Indian Express",
-   "pubDate": "2026-12-01T13:52:00.000Z",
-   "tags": [
-    "fir"
-   ]
-  },
-  {
-   "title": "How Did Indian Oil Adani Gas Get Access To Affidavit Not Yet On Court Record? Delhi High Court Summons Senior Official",
-   "link": "https://www.livelaw.in/high-court/delhi-high-court/how-did-indian-oil-adani-gas-get-access-to-affidavit-not-yet-on-court-record-delhi-high-court-summons-senior-official-560817",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T13:50:16.000Z",
-   "tags": [
-    "court",
-    "summon",
-    "high court"
-   ]
-  },
-  {
-   "title": "CMRL-Exalogic Case | Three Associates Of Former Minister Mohammed Riyas Summoned Only As Witnesses: ED...",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHZkbzJmcTA4dHBUSy1sWWxJNktnMVY1ZUh2TFE5UmlYUG9XUTFiRlpBbDVick05MDAtVnlqZkhnZUllQ0w2cC1zakdKS1hHZm1EZm5WNE1yTmZ6LWVvSV9EX3R6cHlBQ1RBel95NmcybGh5MzJCMEVGOGlMUUNTUnpMNUo5dV9rYjVWa1QyS0tVR2pqTVFIR3BEMWtKd3p2VktyTTFpZGdkX1RqMzNCbWctamItd9IBuwFBVV95cUxOS1RLcnczdTV2c00ya1cwSGxCaFBwRGRnbTRMY1liSmJuYjVlRmRnc3NOblFYQjFhbkdVUGptUE91SC14QTdmQXpKbndYN1ZaWW15X1Y1a3FMOUljTnpDRndTN1UyNzNhcjd3emcxaTVnRHE1YnR4RWJmZGtaczJOQ1NzcXdHM1lNaGlEaGUwNV85el9BSjY2M0U1SzZiNFA3ZUlFUXVmeVZRQ1AyTjZiQzIwanQ0S2VtdHhB?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T13:49:53.000Z",
-   "tags": [
-    "case",
-    "ed",
-    "summon"
-   ]
-  },
-  {
-   "title": "Supreme Court Approves Extradition Of Man To UK For Trial In 2010 Murder Case",
-   "link": "https://www.livelaw.in/top-stories/supreme-court-kanwarjeet-singh-batth-extradition-united-kingdom-murder-case-section-7-extradition-act-rival-versions-assessment-mini-trial-560819",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T13:48:37.000Z",
-   "tags": [
-    "case",
-    "court",
-    "supreme court",
-    "murder"
-   ]
-  },
-  {
-   "title": "DMK faces quid pro quo allegation over delimitation U-turn. Who are its leaders facing ED, vigilance cases",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0ZLenpkXzdlSzB6V054RDV6OVV1b2VCMDVIVEdZV1ppTmY2UThYNmF0d1FvRnRkMFM3OThtV1VpNk15RlRJckM5aUxpaVRiSkY2cE5nX1JuUkYwTDBFV29TWFZVVHU3MlhFZmFNeEhLa3pQR0JTNzJWSHpOMFhQYnpPRjgzN1NwelZ3ZGUwMlFCQVdWR04xTVV6RXo1YzZPb1gya0RnaGdISWFlMDFESjVxWEZPSUl6Wkl4MG9GNUxHbFBXRUw2Ymhla3dqSUF1VjVnQjhIRUVYd9IB3wFBVV95cUxQQnVoU1FNWG5HVjhMZGw3QWF5ckxtQjhfaTlORVV4MDRWS09Dd3VCOTByNmtDQVJPYzFMVlZPdWl0cVpZX2RuOXRxNVlOYmF5c2ZNX3BodUxJZUlvYVAtalg3TUxETk9PelVsdUYwa3Z0bmV3XzRXZk40ODJscjZybjl5OHJ0N2JNanhoLWtsSmUxWWdfUTJmNS1hZ0lKaElRUHFyaG1DamdmWFJqN2pLc0JJWFVUQnhaNTl4QkN2ZEV4aDE3TURmeHRZdHpWM3lIcEx5U1phcHl5VVM2QVpv?oc=5",
-   "source": "ThePrint",
-   "pubDate": "2026-12-01T13:46:31.000Z",
-   "tags": [
-    "case",
-    "ed",
-    "vigilance"
-   ]
-  },
-  {
-   "title": "Failure To Object In Written Statement Not Waiver Of Statutory Notice U/S 80 CPC: Bombay High Court",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQUItZkZrR2gwaDd2Q1FBd0lfVXlnWUJKOGNSa2dzWi1fVUtUdDMxMkFBS2o1WkZlbkR2RzhOSmRNV1lNakc3NEJFUTZHOFJxSGFybW84aTJBZzJaUFRkTG5oSkptNTdSQVgwRGVHVEpTSVlDZk0wM19FQl9RYnB4S0JpTDdFYmtxQU15M2E1cC1JNkZRSm8wczdTQmppQ3RlYk5pQ0dJVnlYazktMi14elBnM0dQZlpQY3FibEM1dGlGUnhFSWfSAcsBQVVfeXFMTkJVNTJIV1luRmFsLXd6YjlOMW9waDNZMjlnT0JZZTN4d2dITmtzUTFiQlZYUTRraTFFWDhUTGg4VzR1YmtVbGdJN0MtcHRmNHRQRmMxTDRoVzRoaXpyUEYyeUViMHJzTHpSdU5uNmIwQTdFVTMxNlozTEhrcDgxbW9FTUVIQW9lc2lsb25JQWFQajFTMGlPWnFSbzhwNmdpbVZhT2NtcW05TVRlNTMtM2xWVWFuNHlRYUtUYTdYbVpYTXRZX0g2UnBWTjg?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T13:40:17.000Z",
-   "tags": [
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "Journalist accused ACP Vivek Bhagat of sexual assault to become famous: Delhi Police to court",
-   "link": "https://www.barandbench.com/news/litigation/journalist-accused-acp-vivek-bhagat-of-sexual-assault-to-become-famous-delhi-police-to-court",
-   "source": "Barandbench",
-   "pubDate": "2026-12-01T13:36:55.000Z",
-   "tags": [
-    "court",
-    "accused",
-    "police",
-    "assault"
-   ]
-  },
-  {
-   "title": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
-   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOZ0JhMGx3dndZOG9ZNjJGOG9tdjBheFJRN2FBSUMyU210OHd5MEYtWDVRZ09Od0o2LXFvenhCbmlocWU4VWg3MmtHMEt2OWZ1bE41ZVp2WU5TTnFRZlkyenNmdUpXTk1aY2RiX192N0JUT0QtMllxaU5FZWNCZFZIeDhXNDUxWU44QWR4NnNrOTZOOTNmM3FCWm9jSC1hSTNNazJaZFEzRlQzeTA4TjI4NWZGcFVGZGxHcEpLd0dBV2RHenRRNHZuUnZXT1lRWjN3SGhWZjc1TmxVRkZpbDJzMVBFMUNtMlJ1SFFiUEthMnpCYXQya2JHbGZ1YmRIT0E2M0ZDNWVWcVZabGc0QlZWVFloRmJDMF9YMThfUWlIMUxSOWpkbFkxMU9LbFFzMFdiT19qdnkydTlwUEVMeXE4WExJdkl2T293UmRjc9IB6AFBVV95cUxNM1gxYmpVVXduZ0E3Ti1jeWR5Umd0aC1ScEhSR2RsN044SDJHX1BuVlBDeG53M3hudll2Z2lRc1BtN29BT1BhbXptOUplWDN2MGlrVDVxRVZpVmRGaHlOQ1E5bUdPM19BeFB2RGtoVVljSTNzRG4tekRlc01wc1pTX2VFN0xXMzdjS0lXNFhsWHJQZEs4WnEzQkZLeUxtNFFEcl81WHlNbklJU0cydk5KOXRWS3BscTM0OXV3V0c1UVEtT2VQNkI5X1F0NW82V3FlVWZReTNCcm1hZ1hoZTc5QUhhUmhxaVpv?oc=5",
-   "source": "The Economic Times",
-   "pubDate": "2026-12-01T13:17:06.000Z",
-   "tags": [
-    "case"
-   ]
-  },
-  {
-   "title": "Uttarakhand High Court Denies Protection To Couple, Notes Live-In Relationship Not Registered Under UCC",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ1I2d2RCelhYcDhOTE9lb20wVHJ2d2RtOVpJT2xLUnQ0c1JOMkZ1UnpVVURwQ3JLSnhMU053VmNmV01tSWRYNVRjQ1BHQi1tMUNXcktLWVBXQXF4cDRYVmZXbnlrQWpVaDFkX083UFJNaFVCekl5d2ZSdFRoMUVkQkNJTnlFVjc2ZGt0cG5sZDdIOHRsNWNjSDdvZ3I4UU5PSXdLdGI1ZG9jNzkyTWxCN2ZGN1lBVTdUU3lQLUlaZjA3NmF2eF9wM01ESTlHMHhkTmhZeGY2Ul94d1pQZmlj0gHkAUFVX3lxTE9hcWxLcmRkTlRZVjZiNk8yT0RaRjhOby0xV2djNnpUYVlEaWRVSWRpZHE2dWUxTVI3QVhZcWxNMFlpUVpkMDBhM0dhLVlMVkk4Nm9OSnpZUFR0d3hJMDNEc1BVLUhNNWlQS2Y5eXQwRmRqNlhScU15ZjRyQjNVWFRfbEU4Z1FaY2E4YVZXYk5sWG9PemhCckg2eVlkSmhRc29PR3JETklOWXIxT1RGVmQxZ3QxVU4xclFRMWNyaVUxSmtodl8wazhuZ283X0xIWEMtZkVCcE9aQTFVYmdhM2RQbDlWUw?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T13:03:57.000Z",
-   "tags": [
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "'Chief Secy Created Hindrance In Regular Court Proceedings': Jharkhand High Court Initiates Suo Motu...",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMGJ2RXFmNENmcE1weTY2cm03Y3poWU5yRE5IUUtMdkV4OFpHSEZ3eHZueE5ZRm00eWQzT2dpTG12ZlNsc2V2eV92OWVWMFVaaE5KSF96UGo1Y0hiNjZKZnN5V1BNNVBaYWVYRllaMmFON2NUVUF0ZmdBLVp0QnBlX0k2TXg5ZEFocUN1VnBOUXFWd3FISk9YODNqa2VtV2NaYXl0cUdDdFRvT1dtUkxWUm5xajNONXRkcFlEMWpJcmtTWkdTbllNMEs3ZEJuelhIQzd6Rmd1QWQ0UWZKNnVzOTE5WdIB6AFBVV95cUxPOHh1WWg5QlpoY3dJMlBWczNWaGxkckI3NWFYd3Q2ZjFyVUE4WEh4RWRJRDJ4SVVkd2hEQ0hCY1lFNURUWThrVTVvQ1NTY01DWDF1dHBIWEMxX2xueWt0emRxMnYyejNzTnd6UzlfSnJJcERIdTV3ZDNnTzdWVGx4SDA1NEQ3N1BNcWxWRE5HTDlYdzR1dTV4VDIyMHgycHRONi1ta21xMDA3NlUxa1JPUWZaRGxuRWg3ZnVHLWRWdC0wbkgzRVBwVlAzTFBOTkxfOXlheE9mX0YxVFRGR1lOa1JFajhxaldS?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T12:58:33.000Z",
-   "tags": [
-    "court",
-    "high court"
-   ]
-  },
-  {
-   "title": "'Scientific Temper Must Come From Education' : Supreme Court Refuses To Entertain Plea Seeking Law Against Black Magic, Superstitions",
-   "link": "https://www.livelaw.in/top-stories/scientific-temper-must-come-from-education-supreme-court-refuses-to-entertain-plea-seeking-law-against-black-magic-superstitions-560803",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T12:36:04.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "'Scientific Temper Must Come From Education' : Supreme Court Refuses To Entertain Plea Seeking Law...",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOd25CVzVxNzFNNnVuOVJnUGVxcnVvVGRQOUhVNHBOeG5UVFl5a0F6VEpCRFo0OExzOThzUzhaaUthaGI0Z0oxeWd4QVd6ckQ1alBqaENSNU5scmVPWWZ2NnRqSzkxcElqaXZKalowS3h3Sk1VeFJlSDVQNDNpR3d2VGEyS3JTZEEtOHJ4Wk54R0JTV3dqeXVQZ1EzVEw5VFJTaU5TbnBEM3ZYX1BQUlVxYXkzVXRrcGdBSExLclNEeUE5SkhrS3FIUTBIT2hRTWVKVjc0eFlFSFc5Y05obHFXeGpjampkQ041SGJnVVcyTTlzdVhkRlgzSGhvMy1BcnfSAYQCQVVfeXFMTy12el9sNXRVMlpyRzJDdF91RE5fQm1lVnd2TFh4ZFVlSXNtb3cyejE4V2E5Tk9NRW1lVjliT1EzQTE2NmgtRWR0Y1piYUNhWHpodzFEc01JMjNUVGpTdVBNVlRsb3EwdEpqdXhoYzg4QnR6WkdfNHUyWFRWWTdvZlBFSl9xa005QWtJSXB0VGVVUXhhT2x4NlV0TUlZamx4NXZpT0tlZUpBMC1wNU12VndNSUU1UW11MXVaUjVjWndFYWZnUThjUEZVbmRaYkgtNjhLMXpjV21nSEZ2Q25RWFdhYTRKbmh0SlVQcEFXcDhOZUdMaEZQTzNoTDNfQTN3a25TaWI?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T12:36:04.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Supreme Court Asks UPSC, Disability Department To Finalise Timeline For Screen-Reader Software In Examinations",
-   "link": "https://www.livelaw.in/top-stories/supreme-court-asks-upsc-disability-department-to-finalise-timeline-for-screen-reader-software-in-examinations-560801",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T12:28:01.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Supreme Court Asks UPSC, Disability Department To Finalise Timeline For Screen-Reader Software In...",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQXctcDZ2T2VRSzgzTXBlM3pGbmtVUWlDWVFuUUF5QjJxdkl4U0wwMVlVTzIzbVFzaXpKWjVybUNTY0pkUzMxRE93T2ZHd1pJSkUwV21SbDlFUEJ4X2xURjgtV0Z5OVk4LURMajJRd1EwRjNVQ1hpSHJaVkVIUml5SWNtOHVlbU83M3dzWjk3NTl1ci1ZcVJuTTZUT1gxUlVBQ3RTOERKMjdlOTFjRnRYX1JBOUh5QW1wS0NLUTQyWGFqb1JUQ1JKdDJVTUNLRXpWUGpPeG5HUzJKNDJEVVVQRWU4RG5pQdIB6wFBVV95cUxQN29lVFVWX19uTTl4MnhNQ2tqSlB2Qy04b25MV2t1SmwxcVZ2cHpreGFKTTQyMFEtTFR6WXc3NXNNeHh0cjBTYlRZbVZ4U1RyU1pOdTg1dmsxSEQwR2JCM0c3UG5hdHBPZ2loN0FlYjVGWm15eUNUdV9ZWFRVaDJGam1mZmR0SjBNTndMOHZvckpsQ3RzaHNzMGNPbTZ1aFJJNlgtaGR3NGNjYXdYbWRlS2VkUEtyUl82cXBqeEJWRm91RTVmdzJOMmtYNW5zSVpWa19lZjZpdE9BRVN5eGltQmtTWWoxVHRlQmFn?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T12:28:01.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "DGP Appointments : Supreme Court Issues Fresh Guidelines To States, Bars Sending Combined List Of Level 16 & 15 Officers To UPSC",
-   "link": "https://www.livelaw.in/top-stories/supreme-court-odisha-govt-dgp-appointment-prakash-singh-state-cant-forward-combined-list-level-15-and-16-officers-can-alter-list-with-sc-approval-560768",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T12:19:08.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Supreme Court Seeks MCD, Railways' Affidavits On Bridge Meant For Pedestrians Allowing Two-Wheeler Movement",
-   "link": "https://www.livelaw.in/news-updates/supreme-court-seeks-mcd-railways-affidavits-on-bridge-meant-for-pedestrians-allowing-two-wheeler-movement-560798",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T12:15:45.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Kerala High Court Directs Payment Of ₹60,000 Compensation To Lawyer Assaulted By Policeman",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYVJ0TGIyeWRRXzBXdWNtd0ZIcVF5VnR0V194ZnhXUVhNU3JkTFJSQjN3OTJ4aEwydzl4WW1GTXM4S1NaajlwOTZtUTRBSUVGUUdHYlk1VlhIYWc2X29ONG1yVTd3VTljYzRZOXVjQVpCSl9FeFY3emVMMHhqanlkb09wZnI4VFBaR0t2VkFKUHRBOEZ5Ym1PdmIzNXRQWmJwWDh0Tjdickx3UDNfNnU3QWdxa1pQZEhudV9RUGkzMzhHZ3RPU3ljQkE5ZFgtZ2ZHc21LNdIB2gFBVV95cUxNeTRvWDU2M0tNNmZSM2xtWUo4Q01qY2VwY3RRVUlnTUhheG1ZSC1XX0lNRmdTV0RTbmY5WHg2MmpBYzdfdF9wMTgxd2xxbUxKcVp5c0pnbTFJd3ExMmtmSFJRWTctMVlLbXplcGY4YzJPckgxY1lIbUVZM25va1duQVhJZ2E2UGNVVy05NldXX1pGT01IWF8yZFlUWHo4X3V3dzM5SDNFRUVMQWdXVDgyeG1nUHdwVHluc1JSSDM1ZnRNY0hUSkxWZXA4RTBGRGlFQjJHeGV2c2N4UQ?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T12:00:18.000Z",
-   "tags": [
-    "court",
-    "high court",
-    "assault"
-   ]
-  },
-  {
-   "title": "Justice may suffer if court expansion plan stays stuck, Punjab and Haryana HC tells Centre",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJnd21JdGFTYTRDdjY5TVpzTWtQMHRsalhrYUhpRTM2bjFVaHBjNkNjcDJOQldwM1ZYVkdyd3FWUlZIblprQWVfMHItTE4tWHc1TjdlWm45ZDdHVUJDd0JvTDVKYXJHUkFSY1ZQYVJVbDVvRDJFRm9YVkFqajB2R0FsR0pIU0d2RG1GV0w3Ykt6bmZRWDBJWWUzMm9JSzNfNlhPT1ZMUnJJR3hkMVJlMm82NUQwLTJLZXhzRmFCMHRpYkg0b3BR0gHMAUFVX3lxTFAtR1JoUUdMZTBFUGt5YnItZnBHOERzUDJaVEEwQW1VNWRSd1Zzbk83cGZzeEo1V2NHaTE3UzRqTzJza2phRkNFZDRESVNBM0tCc1VDdm01YUhPaGZwNW1BWjkxd3N5R0E2cnF1S2ZucjFra1FxY0w4eGEzOFZPejhmMEdmSUdraUw4cTN0N3FCWFRkX3U0SUZ4Y0pXSHRrMUh5OXNhMUZlbDBpU1hwaGZjS2NQVmttMHF5V3k5NW12cWhSMUhfakg4NTFkcA?oc=5",
-   "source": "ThePrint",
-   "pubDate": "2026-12-01T11:52:22.000Z",
-   "tags": [
-    "court"
-   ]
-  },
-  {
-   "title": "Supreme Court forms 7-judge committee to designate Senior Advocates; 357 lawyers apply",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYVhxemdhNTk5bFF4MC00a3hPQmpnVGdnbThITTMzS1lJZng1NnNBM21NSGV3cUNSSG1DeDlEUmVhOGViOFlhTGxnTnRhUHgzTHZwQW00eW1FR1NMeVl1emRPQlJtdXpIXzZYbWxBZ0lMSmZJNHFiVDVBT2ZHMzd3TDZRdEgxMENwZC1kWlhBUW9KVk9NRWk5YVBVY2pQNWFaTlFXS0w0QnpTa0lCY180aTNpWWlLRTJjNlhGMUJXQ2haN2swTDhBONIB1gFBVV95cUxOTEMxanZob1dBcUZKTkhNUUhqajVoMTVlMUtXN0JLZHZVQXotYW5TaS1vbTBXaUFGWGZPdzhMc3BCNFB0NjVhNXRhOU9hTWxqbGh4bEhnYTNfNkdKVkVZSnBzVWdIbFBtUzFvRVVWOWdFakp5U0o2QjVjRW9hUlNJZ1VjU3dYa2V5d3g2aXcyeXlJbUcxSEFMUkEyRVNVQU45WVNYV0JSU0xnX2xpRkpOQVhfSi0zWXo0SzEtNG5TOExnTnlpTjkwaVpwUWVvZVVhYTM0UzJB?oc=5",
-   "source": "Bar and Bench",
-   "pubDate": "2026-12-01T11:45:58.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Delimitation Vote : Police Not Stopping Congress MP Prashant Padole, Says SG; Supreme Court Allows His Travel For Lok Sabha Session",
-   "link": "https://www.livelaw.in/top-stories/police-not-stopping-congress-mp-prashant-padole-says-sg-supreme-court-allows-his-travel-for-lok-sabha-vote-on-delimitation-560760",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T11:21:49.000Z",
-   "tags": [
-    "court",
-    "police",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "6 arrested with methamphetamine worth ₹2.49 crore in Bengaluru",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSmJMRW5uV1ZSSERMSHRZMlRkY29hVHpTNWNTMEVqMGF6TGptTU5zVjRuT0lsZWtFYUl5cThYNUIxY1pQN2plM3ZrR3MwUVpHaktDQlZ1UjIwX1NoSFp5T2FQcnVWWUFDbkNabUdZQzZLUHlJQlQzbHhUV0NUZkRyeWJQYmp4S0s0Ujl2ODBZTTEwUWNMVkpUNzFSOGxHZXc3czRNWmNHM2tIbDVpalE4U0RpbDUtYnZmV2ozVmFuVmhRdzR5UGl4ek9sMVpZaW13cjY0Q2FjYU81X3BH0gHjAUFVX3lxTE5USlNYdWhRazhWeURCMVk5Y1lNcE1HRGJteDUzSFZMZjJsS0twU0dOZnE4U0k2UGZEVktiaVMtSndFVEpGWk9FVTIta1B6RXR2NUg3UUFDNlBNN05WaS1XX21oSW9WemtUT3BqeWtYbk9wRWloMERhNXdhZzNNdVFyS0QzS1hBXzlEMW1US1FIWVRHTHZXT2EwTDlTbE5EdEdEY2pQZ3RJNE16WXI1clc5c3FnbE9oUk9nQU5hZmZsX1pUbUxuZEk3cl9LTVZkdUZrbDl4OHhhYXptREhpUExIa3JN?oc=5",
-   "source": "The Hindu",
-   "pubDate": "2026-12-01T11:18:09.000Z",
-   "tags": [
-    "arrest"
-   ]
-  },
-  {
-   "title": "Litigants from South India don't do this: Supreme Court slams \"shortcut\" writ petitions by Delhi litigants",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQzZzQ3RfNEdjZHFNNFZZc2hLLTF0aEx2WGMydldMell0Z1ZmeU5HRVF1TkZVaWJMS293bkxZbGlELWNBajM5NDJfLWhyWmVPUTMwZHBCekVmWFJDaW92TEJlbDRZM0s2aUVUcWxiSDlRak8zeEtjOG4xcVFBaGRwZW5UQUdKNFhfcmpmaFBDdGJlNU5pWFA5TUg4YkVwYVU1aHN0SmhNSnYzX0daT3U1blhXNWV4eUNRLU04aHZXdlBuMnpHa1E2SUFnc1VaRkU0NHpDRW1OVjZiVEUwZGJZ0gHsAUFVX3lxTE5yR1lmTzdpZjBydnB5bUZ2eFlRLWdkWVJCOC1NZVdBSlVqZXdfMTFHZlFmWTNIMXMxSno1TWhrSEEzdExDd1VPT01Xd2xpNnVoLXV3Rm1JdndfRmxzRVlxanMwR1lXRTYxSndCTGlsbThiZzlFTk9tUzNwX0w4dW9XOEVjY3lscXNEb2JNakl6RUNrUmRGLWF5RTV2bGxZLUt1VlZmSURHQmllX3FCQ240eTU4eDZmMUVTcjc4REJHdFE5M2V6WW5kMk0xdldpRFJfOV94OHFWbExqd3RIYVV6eFVueEhSdEtLblc0?oc=5",
-   "source": "Bar and Bench",
-   "pubDate": "2026-12-01T10:31:47.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Telcos must offer rebates, extend plan validity in case of significant network outage: TRAI",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa1lzY1pFNG5TRjA5dDBQRVlfLVY5TXJCSnhScjVJYXhGNU1EU2UxTFZZd01ydUZ1Ykk3SHctVGZUMHd0bWsteVNrRVh5QmREdmR5UDYzc2syVk8tWGtoN3V5RGhmM29sb1R4bE52Q2pMcmg4YUxkdHY5dDlwUEd0djlFeDFzbFpyMnlLRnROVzA5dzRsbll1NVBfTTViRVFEVUQ3NTN1eERWM0lfSWFVV0FCNk1Eb2VTQjdVVlN3N25wUk84dGtoSFRzMHdJUWhoSTRGYnN3UG9yLU9iY2t4blpNVFZoeGfSAe4BQVVfeXFMT2ZVWVM5a3hPcXJ4TXJsb1BaOWREWlZ2d2F0dE44dkhsc1FLYlRLVzNibUJwZ2toQUVsUnBSWVBQTnZjQTNmMjVoY2VsTkVzaUhoVGktSHJ5dENMRHhBaUdWbjZtV3pyNC1mbXVoQkJNSVNSS29FYkRMbUZadS1meXFRM2dFSGxUNXBPaUt0elVlRXg0eUFpTkdNbUhkcE9aYUtKRFZWNUNEdXR1YkpGV3o4WE9TMFRRSm5vS2dfd2ZLRjhpX1hQMHhZVnJTY3BjZzNPd21QZDZKRWM1RkhteEYzMy1oOTVmLTFZQ1Bsdw?oc=5",
-   "source": "The Hindu",
-   "pubDate": "2026-12-01T10:26:26.000Z",
-   "tags": [
-    "case"
-   ]
-  },
-  {
-   "title": "Calcutta High Court Quashes Criminal Case Against Three Relatives In Property Dispute, Says Complaint Was ...",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTXFmcXc1QTdVdmxNRFkzTkNHTFBkOXRvV3I4Q2xPQW5KTUNCNmZEcExPb095US1uY1YzNXBoMVUxR25nWjAzY0NyamlTREJ0QW9KT0hXRTlCTEF3VUNTSTZhSkNjaW80SVBld183MU9nRGpaVE96R2NyVmZYVmhwTHF1Y0kzaWlfcXJJUi1VRWVlYVdKbjBtelFRbjMxbkdGbmpzOHJiakhWUXVsZG1Lb3FoYzlneXhYYUVGd0o4bVF6N3Y4SWFEa1hVZDVWUEgxY2RBV1ltNlRHNmMxVDBtekV1ZjlvRERhb1psZzJJYXZyUkN3SmU5X056ckdvUnVzYWgtQnRMUmxsbTdkMHI2TtIBlgJBVV95cUxQUEJucWFOZ3QtRFU0VUNtOEdIRUVpaG1ITmlNdEtTY1VWU0pwdUNGVjhNTmtoYmEzaE9ocVJYXy1mejFwemg5OXNvTEZIdjR5MGpraEZUMzVlR0hOQW9jRlFXMmF0bGRGOXgwTlZsaDRSeklMY1hDWHdEeEJYOFpvWUNKWU9OZGRnNHlFM2M5bUw3M2w4d1BHUjNZSFUwVncwM2hxZkpHZUdkb242cWNuakhLUHlsOXhkNG5lbHBFeEQwWklwM1lxX2dKa0pXbkR4ckZrNGlXLUpsWFd2T0h2VVBvMmlrcHJhSlZvZVdaRUhwNng5QlZEREpxWmFBZ2I2V3pZcnpTckFSRjQ1RjhnOUFNZHI3Zw?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T10:05:28.000Z",
-   "tags": [
-    "case",
-    "court",
-    "high court",
-    "complaint"
-   ]
-  },
-  {
-   "title": "DGP Appointments : Supreme Court Issues Fresh Guidelines To States, Bars Sending Combined List Of Level...",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVXFQdnhiYm5leFlwUUlOcEgyMU1HUk1XcGMzS2F6b21SSm1QdTdvMnFuR3JMby11dVRVLXVpU1FUMzRqOG9qMmZMdzUwVzZKejJJUGRNa0ZNNFljbGNxbjhnMHBxLVRkNmNBd0lhdjdWN2ZkcFJ4WkJoQVdXMG5Oem1Jd3J2a2dEVzNHd1BCYlpGQkN2UHZBN1BZbG0wbkVFUGFUU2dGSmFvRkxvWXhkMnNuS0doVjBrakRFTDZaM1pVSm9JYjVEZmkyM2ZudVhydEpYdGhTQjdwbUVVYjc2LTg3VWZTRlVyU0xWWC1ibGU5bmZqUUxQTVRGal9peDJFdjVXOUw4RnlzQlVFRXdTZmhwMnczZ9IBmwJBVV95cUxOc3VtSDJPRGl2Wnc1X1ZDbTkxRnFLdER5UHJJLXM3aDQwZlNPZHdBVFp0aWJxV1UyMVVyNl9UMi1hM2JUX2VWdmFueXFCVlEzM1JrV082WklieGg2QkRZcF9ISWhZRmhNVzd4eVdPczdESkFkOTNnNTY0WURLSmt2dnlIRmtmZjViODkxU1hxdUVlRE5XUE9pMzBVMTluOUhRUjh6V3gxeWVaMHJCeGNyY09yS25RS3BTNmR0QmNNOHNOLU9DUFFtZXZXcVNkd0ZKbVZaYlZZUW5oYWdHdEVoaFYzSXVBaG14Q2ZEdVF3X2FuQkJ4TWNFY05JQ21ieHJIeHpzM05UanZJZU9tYm40bGJnYkQtYWNYTFZ3?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T09:54:37.000Z",
-   "tags": [
-    "court",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Delimitation Vote : Maharashtra Congress Chief Moves Supreme Court, Alleges Nagpur Police Detaining MP Prashant Padole In Hospital",
-   "link": "https://www.livelaw.in/top-stories/delimitation-vote-maharashtra-congress-chief-moves-supreme-court-alleges-police-detaining-mp-prashant-padole-in-hospital-560748",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T09:30:38.000Z",
-   "tags": [
-    "court",
-    "police",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Delimitation Vote : Police Not Stopping Congress MP Prashant Padole, Says SG; Supreme Court Allows His...",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTlBndzlZUUxBcnNyTzlUWFdEbWhPOHlCd25Sd05FYm5MUWt3SUpUamozc3hOLV9fVGF3aHhhT0J1VFJDdmlBeG5SdVpIWENUR1E5MHF3NkNiaWFZT3ktaTEtSEgwNVZZVGFQNTBJQWNkelQxUzBQOER1NFpCajF4ai1GcHZDOE0xdjF4MldEZ01BaXAxYjB1ZUhkOXdvR19iYmFmbmVFT3NMQml4b1BVZnhhZkIydXRkSFdOUjAyMFNqZTRaNzRhQmtDZElVaVd3VTlmdFBCRUtXUkZyR0t6ZzBOMVM1eklVX1BwbW10dUFLSXZQbEtj0gH8AUFVX3lxTE5nLW1FX3N4MEtKQmxwX3ZWUGJRbGU0M3BXVEdzbEdTUDBvczFNRlExZnhrUFAyU1JQX1BZUFBSYzBjckJINm5WMmg0eEhBR1VzdXlEUThQVGRnalJPbkZGcURrYThFS24wM0h4QnpKRHV4RWZhSW9KOTM1TFV2aUI4dWhocXhRWnNWOWNWQk8tRV91R0RZUzRvUXlaQ3psN2l5WHplVFFiSDB6SVdZdHVEQ05TbjQ4ZjFucDFaV0VqTWJzdlZWQ0dsZzA5NjlWT0tSTGwtbXVrU0x2ZjV0OTN2YkFiOTg4UXFreDlpbVVJbHpIWXN2WTRVYTJwUA?oc=5",
-   "source": "Live Law",
-   "pubDate": "2026-12-01T09:12:30.000Z",
-   "tags": [
-    "court",
-    "police",
-    "supreme court"
-   ]
-  },
-  {
-   "title": "Calcutta High Court Bars WB Police From Visiting Homes Of SIR Appellants To Verify Documents Till Monday",
-   "link": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-halts-doorstep-police-verification-of-documents-of-sir-appellants-till-monday-560759",
-   "source": "Supreme Court - High Court - Legal Breaking News | Live Law India",
-   "pubDate": "2026-12-01T09:12:05.000Z",
-   "tags": [
-    "court",
-    "police",
-    "high court"
-   ]
-  },
-  {
-   "title": "Delimitation vote: Maharashtra denies detaining Congress MP Prashant Padole; Supreme Court says don't obstruct his travel to Delhi",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdTVLMktRVnZnN2xUN2RXMjZSY1JoYTdHVzVlRXBwUmMyRFJSVVVOWGpoc0xmek41MVFjUllRQTVNWlZWR2VaQnVMMmlTZmNIQWQyWXlQd0gtU2RWZ2pILVN2cng4QUZVUE1mbGVyVTlSdldCcG1TTjZ3UVdJT0Q4WXVfUmVzRHNjVHBwcjlEQWZBcXRIbUxiWEhIWW1UeEZUOHg3N0xnS3lsWTBkdXR2WWlEWGlDRk56bHdwNVlXbFp4U2JndjNJdnZncHAzdno4ZVAtNzJIbWlQc1lYalRMbG5FQkFNZmFkOGp1VXJidDZTbW8xSUxKandZQmVOanpl0gGOAkFVX3lxTFA0eTdQR01rTWpNaEx1dlVIejdGRXB1N3dZVnFERjdRa0IxWG15Q3U2X2s0S0xsaGhXM290UUV4aE5kMjN0ekxxQml0SzhVTGJSN05zaFJtWDNJc2lhMmFVYVJnRHk4eTdUNnEybFVLYmRhQlAxTTN4Z2xDc2VZV2Rid2pwUGh3dkU5TXIxZ3drLXFGczVLQjVKbnZ6NnBVWUhfMXozMGVfcEF5a1E2V25IRTgzcFA1NnlpM3Q3clAzQUo2b3BZMmZKcm03MnJnN3dZN3gzeXQ1dXB6ZTNsaENqME43WENpYWF6VDVjdWFWM2EzMDhTZEw4WXpRTEtoREJOMXh1cmxjQmM5WmdKdw?oc=5",
-   "source": "Bar and Bench",
-   "pubDate": "2026-12-01T09:11:28.000Z",
-   "tags": [
-    "court",
-    "supreme court"
    ]
   }
  ]
